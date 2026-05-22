@@ -1,0 +1,501 @@
+client_id,client_name,registration_jurisdiction,operating_region,sector,years_in_operation,ownership_layers,ubo_identified,high_risk_country_exposure,product_type,expected_monthly_transaction_amount,transaction_frequency,counterparty_concentration,pep_flag,sanctions_hit,adverse_news_flag,documentation_complete,source_of_funds_verified,business_purpose_clear,transaction_anomaly_score,jurisdiction_risk_score,sector_risk_score,ownership_risk_score,transaction_risk_score,screening_risk_score,documentation_risk_score,total_risk_score,risk_level,recommended_action
+C0001,Client_0001 Ltd,British Virgin Islands,Europe,Manufacturing,10,2,No,Yes,Corporate account,104940,30,0.13,No,No,Yes,Yes,Yes,Yes,50.7,72.0,25.0,73,35.39,60,0,48.18,High,Enhanced due diligence
+C0002,Client_0002 Ltd,Singapore,Offshore Financial Centre,Import/Export,26,3,Yes,No,Investment product access,122364,27,0.2,No,No,No,Yes,No,No,9.06,40.0,50.0,42,28.81,0,65,34.06,Low,Standard onboarding
+C0003,Client_0003 Ltd,Cayman Islands,Offshore Financial Centre,Manufacturing,2,2,Yes,No,Trade finance,138732,24,0.38,No,No,Yes,Yes,Yes,Yes,54.99,67.0,25.0,28,42.5,60,0,41.85,Medium,Compliance review
+C0004,Client_0004 Ltd,United Arab Emirates,Southeast Asia,Manufacturing,14,2,Yes,No,Trade finance,348432,37,0.19,No,No,No,No,Yes,Yes,55.85,45.0,25.0,28,37.92,0,45,29.03,Low,Standard onboarding
+C0005,Client_0005 Ltd,Mainland China,Southeast Asia,FinTech,25,5,No,No,Virtual account,925599,25,0.4,No,No,Yes,Yes,No,Yes,69.39,39.0,55.0,100,53.38,60,35,57.23,High,Enhanced due diligence
+C0006,Client_0006 Ltd,High-Risk Jurisdiction B,Middle East,Import/Export,29,2,Yes,Yes,FX service,695526,21,0.4,No,No,No,Yes,Yes,Yes,88.6,99.0,50.0,28,57.22,0,0,42.94,Medium,Compliance review
+C0007,Client_0007 Ltd,United Arab Emirates,Hong Kong,Online Gaming,8,4,No,No,Corporate account,383085,28,0.13,No,No,No,Yes,Yes,Yes,4.76,39.0,80.0,100,26.2,0,0,40.04,High,Enhanced due diligence
+C0008,Client_0008 Ltd,British Virgin Islands,Middle East,Trading,20,3,Yes,No,Trade finance,64110,25,0.36,No,No,No,Yes,No,No,33.45,64.0,45.0,42,31.69,0,65,38.69,Low,Standard onboarding
+C0009,Client_0009 Ltd,Mainland China,Southeast Asia,Real Estate,6,1,Yes,No,Cross-border payment,64348,22,0.19,No,No,No,No,No,Yes,25.67,39.0,60.0,14,25.88,0,80,32.08,Low,Standard onboarding
+C0010,Client_0010 Ltd,Singapore,Mainland China,Import/Export,4,2,Yes,No,Corporate account,413847,34,0.24,No,No,No,No,Yes,Yes,45.8,26.0,50.0,28,37.16,0,45,28.83,Low,Standard onboarding
+C0011,Client_0011 Ltd,Hong Kong,Mainland China,Real Estate,11,3,Yes,No,Cross-border payment,63230,27,0.37,No,No,No,Yes,Yes,Yes,42.29,32.0,60.0,42,33.71,0,0,28.44,Low,Standard onboarding
+C0012,Client_0012 Ltd,High-Risk Jurisdiction A,Offshore Financial Centre,FinTech,27,5,No,Yes,Cross-border payment,193771,16,0.53,No,No,Yes,Yes,No,Yes,36.85,100.0,55.0,100,42.62,60,35,67.27,EDD Required,Escalate to compliance team
+C0013,Client_0013 Ltd,United Kingdom,Mainland China,Import/Export,21,2,Yes,Yes,FX service,329111,33,0.14,No,No,No,Yes,Yes,Yes,64.61,46.0,50.0,28,38.42,0,0,28.58,Low,Standard onboarding
+C0014,Client_0014 Ltd,British Virgin Islands,Hong Kong,Charity/Non-profit,15,1,Yes,No,Corporate account,77840,26,0.5,No,No,No,Yes,Yes,Yes,17.77,54.0,65.0,14,32.05,0,0,29.06,Low,Standard onboarding
+C0015,Client_0015 Ltd,Singapore,Hong Kong,Trading,9,2,Yes,Yes,Virtual account,87181,27,0.4,No,No,No,No,Yes,Yes,19.1,44.0,45.0,28,29.82,0,45,30.21,EDD Required,Escalate to compliance team
+C0016,Client_0016 Ltd,Hong Kong,Mainland China,Manufacturing,5,1,Yes,No,Trade finance,220991,28,0.36,No,No,No,Yes,Yes,No,19.47,32.0,25.0,14,34.89,0,30,22.23,Low,Standard onboarding
+C0017,Client_0017 Ltd,United Kingdom,Hong Kong,Real Estate,9,3,Yes,No,Cross-border payment,401776,28,0.26,No,No,No,No,No,Yes,34.07,24.0,60.0,42,35.31,0,80,35.16,Low,Standard onboarding
+C0018,Client_0018 Ltd,Mainland China,Middle East,Professional Services,5,2,Yes,No,Investment product access,701881,27,0.38,No,No,Yes,Yes,Yes,Yes,14.97,43.0,35.0,28,41.99,60,0,38.45,Low,Standard onboarding
+C0019,Client_0019 Ltd,British Virgin Islands,Mainland China,Manufacturing,6,3,No,No,Cross-border payment,445545,23,0.15,No,No,No,Yes,No,Yes,40.93,56.0,25.0,87,33.94,0,35,38.29,High,Enhanced due diligence
+C0020,Client_0020 Ltd,United Kingdom,Middle East,Import/Export,21,4,No,No,Cross-border payment,261361,29,0.25,No,No,Yes,Yes,Yes,No,38.36,34.0,50.0,100,35.92,60,30,51.48,High,Enhanced due diligence
+C0021,Client_0021 Ltd,United Arab Emirates,Offshore Financial Centre,Crypto-related,4,2,No,No,Trade finance,115129,31,0.49,No,No,No,No,Yes,Yes,24.7,55.0,85.0,73,39.19,0,45,47.04,High,Enhanced due diligence
+C0022,Client_0022 Ltd,Hong Kong,Hong Kong,Real Estate,2,2,Yes,No,FX service,83208,31,0.39,No,No,No,Yes,Yes,No,61.22,30.0,60.0,28,37.99,0,30,29.8,Low,Standard onboarding
+C0023,Client_0023 Ltd,High-Risk Jurisdiction B,Mainland China,Charity/Non-profit,17,3,Yes,Yes,Virtual account,145673,27,0.42,No,No,No,Yes,Yes,Yes,40.69,91.0,65.0,42,40.64,0,0,42.38,Medium,Compliance review
+C0024,Client_0024 Ltd,Cayman Islands,Europe,FinTech,9,3,Yes,No,Corporate account,365834,22,0.82,No,No,Yes,Yes,No,No,65.38,49.0,55.0,42,55.58,60,65,53.97,Medium,Compliance review
+C0025,Client_0025 Ltd,British Virgin Islands,Mainland China,Real Estate,14,4,No,No,Corporate account,339974,29,0.24,No,No,No,Yes,Yes,Yes,37.71,56.0,60.0,100,35.54,0,0,42.31,High,Enhanced due diligence
+C0026,Client_0026 Ltd,Mainland China,Hong Kong,Trading,5,1,Yes,No,Cross-border payment,29736,31,0.43,Yes,No,No,Yes,Yes,Yes,41.47,33.0,45.0,14,35.04,50,0,32.46,Low,Standard onboarding
+C0027,Client_0027 Ltd,Singapore,High-Risk Region,Online Gaming,7,2,Yes,Yes,Trade finance,110672,25,0.15,No,No,No,Yes,Yes,Yes,29.62,68.0,80.0,28,31.67,0,0,36.13,Low,Standard onboarding
+C0028,Client_0028 Ltd,Mainland China,High-Risk Region,Trading,14,1,Yes,Yes,FX service,809772,18,0.64,No,No,Yes,Yes,Yes,Yes,41.84,77.0,45.0,14,53.87,60,0,47.02,Medium,Compliance review
+C0029,Client_0029 Ltd,Mainland China,Middle East,Real Estate,21,4,Yes,No,Cross-border payment,262817,21,0.29,No,No,Yes,Yes,Yes,Yes,57.67,43.0,60.0,56,40.78,60,0,46.16,Medium,Compliance review
+C0030,Client_0030 Ltd,United Arab Emirates,Hong Kong,Import/Export,13,2,Yes,No,Trade finance,58864,35,0.33,No,No,No,Yes,Yes,Yes,32.95,39.0,50.0,28,30.84,0,0,25.67,Low,Standard onboarding
+C0031,Client_0031 Ltd,United Arab Emirates,Europe,FinTech,17,2,Yes,Yes,Trade finance,2560777,24,0.07,No,No,Yes,Yes,Yes,Yes,53.41,57.0,55.0,28,47.93,60,0,45.44,Medium,Compliance review
+C0032,Client_0032 Ltd,High-Risk Jurisdiction A,Europe,Real Estate,16,1,Yes,Yes,Cross-border payment,235875,26,0.33,No,No,No,Yes,Yes,Yes,24.12,84.0,60.0,14,35.07,0,0,34.91,Low,Standard onboarding
+C0033,Client_0033 Ltd,Hong Kong,Hong Kong,Import/Export,9,1,Yes,No,FX service,356587,21,0.13,Yes,No,No,No,Yes,Yes,58.7,30.0,50.0,14,36.99,50,45,37.5,Low,Standard onboarding
+C0034,Client_0034 Ltd,Hong Kong,Europe,Crypto-related,9,3,Yes,No,Corporate account,362045,21,0.7,No,Yes,No,Yes,Yes,Yes,29.24,28.0,85.0,42,45.35,100,0,53.72,EDD Required,Escalate to compliance team
+C0035,Client_0035 Ltd,Singapore,Mainland China,Import/Export,13,1,Yes,No,Cross-border payment,168115,23,0.29,No,No,No,Yes,Yes,No,60.74,26.0,50.0,14,41.4,0,30,26.08,Low,Standard onboarding
+C0036,Client_0036 Ltd,Mainland China,Mainland China,FinTech,1,1,Yes,No,FX service,117293,33,0.17,No,No,No,Yes,Yes,Yes,43.34,35.0,55.0,14,34.92,0,0,24.33,Low,Standard onboarding
+C0037,Client_0037 Ltd,Mainland China,Southeast Asia,Trading,21,4,No,No,Corporate account,2026205,27,0.31,No,No,No,No,No,Yes,75.46,39.0,45.0,100,58.34,0,80,49.22,EDD Required,Escalate to compliance team
+C0038,Client_0038 Ltd,Singapore,Mainland China,Import/Export,19,3,Yes,No,Corporate account,662123,28,0.21,No,No,No,Yes,Yes,No,16.61,26.0,50.0,42,38.07,0,30,29.61,Low,Standard onboarding
+C0039,Client_0039 Ltd,Hong Kong,Mainland China,Import/Export,10,1,Yes,No,Virtual account,552350,24,0.02,No,No,Yes,Yes,Yes,Yes,9.52,32.0,50.0,14,31.9,60,0,34.38,Low,Standard onboarding
+C0040,Client_0040 Ltd,United Kingdom,Middle East,Manufacturing,12,1,Yes,No,Trade finance,432047,31,0.32,No,No,No,Yes,Yes,Yes,28.44,34.0,25.0,14,35.69,0,0,19.79,Low,Standard onboarding
+C0041,Client_0041 Ltd,Singapore,High-Risk Region,Manufacturing,10,5,No,Yes,Virtual account,89026,25,0.15,Yes,No,Yes,Yes,No,Yes,11.54,68.0,25.0,100,22.06,100,35,60.26,EDD Required,Escalate to compliance team
+C0042,Client_0042 Ltd,British Virgin Islands,Southeast Asia,Real Estate,20,3,Yes,No,Cross-border payment,871116,27,0.32,No,No,No,Yes,Yes,Yes,11.58,60.0,60.0,42,39.82,0,0,35.26,Low,Standard onboarding
+C0043,Client_0043 Ltd,United Arab Emirates,Middle East,Real Estate,23,2,Yes,Yes,Trade finance,104492,27,0.6,No,No,No,Yes,Yes,Yes,55.67,69.0,60.0,28,48.13,0,0,36.63,Low,Standard onboarding
+C0044,Client_0044 Ltd,Hong Kong,High-Risk Region,Real Estate,4,1,Yes,Yes,Cross-border payment,322316,31,0.52,Yes,No,No,No,No,Yes,41.91,74.0,60.0,14,43.38,50,80,52.58,EDD Required,Escalate to compliance team
+C0045,Client_0045 Ltd,British Virgin Islands,Mainland China,Manufacturing,13,1,Yes,No,Trade finance,47127,28,0.56,No,No,No,Yes,Yes,Yes,31.45,56.0,25.0,14,36.29,0,0,24.31,Low,Standard onboarding
+C0046,Client_0046 Ltd,British Virgin Islands,Southeast Asia,Trading,1,1,No,No,Trade finance,31544,23,0.36,No,No,No,Yes,Yes,Yes,33.49,60.0,45.0,59,31.7,0,0,33.94,High,Enhanced due diligence
+C0047,Client_0047 Ltd,Hong Kong,Hong Kong,Manufacturing,14,3,Yes,No,Cross-border payment,333798,26,0.31,No,No,No,No,Yes,Yes,28.86,30.0,25.0,42,35.52,0,45,27.65,Low,Standard onboarding
+C0048,Client_0048 Ltd,Hong Kong,Mainland China,Professional Services,8,1,Yes,No,Corporate account,108110,22,0.11,No,No,No,Yes,Yes,Yes,78.31,32.0,35.0,14,40.41,0,0,21.83,Low,Standard onboarding
+C0049,Client_0049 Ltd,United Arab Emirates,Middle East,Crypto-related,11,1,Yes,No,Trade finance,33218,30,0.41,No,No,No,Yes,No,Yes,25.82,49.0,85.0,14,31.41,0,35,34.43,Low,Standard onboarding
+C0050,Client_0050 Ltd,Mainland China,Southeast Asia,Trading,14,3,Yes,No,Trade finance,416903,20,0.58,No,No,No,No,Yes,No,12.91,39.0,45.0,42,39.08,0,75,36.17,Low,Standard onboarding
+C0051,Client_0051 Ltd,Mainland China,Southeast Asia,Real Estate,10,4,No,Yes,Cross-border payment,2022977,23,0.36,Yes,No,No,Yes,Yes,Yes,59.51,59.0,60.0,100,56.4,50,0,57.08,High,Enhanced due diligence
+C0052,Client_0052 Ltd,Mainland China,Mainland China,Manufacturing,12,3,Yes,No,Trade finance,974384,27,0.79,No,No,No,No,No,Yes,37.25,35.0,25.0,42,56.7,0,80,36.39,Low,Standard onboarding
+C0053,Client_0053 Ltd,British Virgin Islands,Mainland China,Trading,23,2,Yes,No,Trade finance,187715,31,0.34,No,No,No,Yes,No,Yes,86.85,56.0,45.0,28,47.87,0,35,35.22,EDD Required,Escalate to compliance team
+C0054,Client_0054 Ltd,United Kingdom,Offshore Financial Centre,Manufacturing,25,2,No,No,Trade finance,244959,23,0.55,No,No,No,Yes,Yes,No,30.42,40.0,25.0,73,41.83,0,30,34.07,High,Enhanced due diligence
+C0055,Client_0055 Ltd,United Arab Emirates,Mainland China,Trading,1,2,Yes,Yes,Cross-border payment,589899,28,0.24,No,No,No,Yes,Yes,Yes,60.61,61.0,45.0,28,47.62,0,0,32.67,Low,Standard onboarding
+C0056,Client_0056 Ltd,British Virgin Islands,Mainland China,Real Estate,12,1,Yes,No,Corporate account,745737,31,0.25,No,No,No,Yes,Yes,Yes,65.81,56.0,60.0,14,48.91,0,0,32.08,Low,Standard onboarding
+C0057,Client_0057 Ltd,Singapore,Hong Kong,Online Gaming,26,2,Yes,No,Investment product access,172209,35,0.21,No,No,No,No,No,Yes,30.53,24.0,80.0,28,33.36,0,80,35.67,Low,Standard onboarding
+C0058,Client_0058 Ltd,United Kingdom,Southeast Asia,Trading,16,2,Yes,No,FX service,251243,31,0.19,No,No,No,No,No,Yes,25.66,30.0,45.0,28,31.88,0,80,31.33,Low,Standard onboarding
+C0059,Client_0059 Ltd,Mainland China,Southeast Asia,FinTech,7,2,Yes,No,FX service,327949,21,0.59,No,No,No,Yes,Yes,Yes,58.31,39.0,55.0,28,48.41,0,0,29.93,Low,Standard onboarding
+C0060,Client_0060 Ltd,Mainland China,Southeast Asia,Real Estate,18,4,Yes,No,Virtual account,422471,26,0.1,No,No,No,Yes,Yes,Yes,54.65,39.0,60.0,56,35.43,0,0,32.29,Low,Standard onboarding
+C0061,Client_0061 Ltd,United Kingdom,Mainland China,Charity/Non-profit,5,5,Yes,No,Investment product access,212548,25,0.16,No,No,No,Yes,Yes,Yes,10.97,26.0,65.0,70,28.19,0,0,31.09,Low,Standard onboarding
+C0062,Client_0062 Ltd,Singapore,Hong Kong,FinTech,1,1,No,No,FX service,215327,32,0.72,No,No,No,Yes,No,Yes,17.17,24.0,55.0,59,43.43,0,35,34.09,High,Enhanced due diligence
+C0063,Client_0063 Ltd,United Kingdom,Offshore Financial Centre,Trading,19,2,Yes,No,Virtual account,964951,37,0.52,Yes,No,No,No,Yes,Yes,0.0,40.0,45.0,28,42.5,50,45,41.95,Medium,Compliance review
+C0064,Client_0064 Ltd,United Arab Emirates,Europe,FinTech,16,1,Yes,Yes,Virtual account,813841,26,0.26,No,No,Yes,Yes,Yes,Yes,55.1,57.0,55.0,14,47.02,60,0,43.15,Medium,Compliance review
+C0065,Client_0065 Ltd,United Kingdom,Europe,Trading,23,2,Yes,No,Corporate account,391371,24,0.39,No,No,No,Yes,Yes,Yes,36.24,22.0,45.0,28,39.0,0,0,23.15,Low,Standard onboarding
+C0066,Client_0066 Ltd,United Kingdom,Europe,Charity/Non-profit,11,1,Yes,No,Trade finance,1354725,28,0.28,No,No,Yes,No,Yes,Yes,38.43,22.0,65.0,14,44.19,60,45,41.59,Medium,Compliance review
+C0067,Client_0067 Ltd,United Kingdom,Middle East,Import/Export,26,1,Yes,No,Cross-border payment,164976,23,0.52,No,No,Yes,Yes,Yes,Yes,4.79,34.0,50.0,14,35.96,60,0,35.59,Low,Standard onboarding
+C0068,Client_0068 Ltd,Hong Kong,Mainland China,Real Estate,13,3,Yes,No,Cross-border payment,1230552,31,0.2,No,No,No,Yes,No,Yes,17.84,32.0,60.0,42,38.07,0,35,32.81,Low,Standard onboarding
+C0069,Client_0069 Ltd,Mainland China,Hong Kong,Manufacturing,23,2,Yes,No,FX service,417699,32,0.17,No,No,No,Yes,Yes,Yes,31.48,33.0,25.0,28,32.55,0,0,21.06,Low,Standard onboarding
+C0070,Client_0070 Ltd,Singapore,Southeast Asia,Import/Export,4,4,No,No,FX service,5000000,33,0.25,No,No,No,Yes,Yes,No,27.21,30.0,50.0,100,47.19,0,30,40.94,High,Enhanced due diligence
+C0071,Client_0071 Ltd,Mainland China,Hong Kong,Crypto-related,3,1,Yes,No,Trade finance,73682,30,0.58,No,No,No,Yes,Yes,Yes,44.59,33.0,85.0,14,39.42,0,0,29.33,Low,Standard onboarding
+C0072,Client_0072 Ltd,Singapore,Offshore Financial Centre,FinTech,24,1,Yes,No,FX service,121863,26,0.11,No,No,No,Yes,No,Yes,54.84,40.0,55.0,14,35.72,0,35,28.99,Low,Standard onboarding
+C0073,Client_0073 Ltd,Cayman Islands,Southeast Asia,Import/Export,26,2,Yes,No,FX service,369091,30,0.5,No,No,No,Yes,Yes,Yes,91.93,57.0,50.0,28,52.89,0,0,33.68,Low,Standard onboarding
+C0074,Client_0074 Ltd,Hong Kong,Middle East,Online Gaming,29,1,Yes,Yes,Virtual account,361217,35,0.3,No,No,No,Yes,Yes,No,41.56,60.0,80.0,14,37.81,0,30,36.66,Low,Standard onboarding
+C0075,Client_0075 Ltd,Mainland China,Offshore Financial Centre,Crypto-related,10,1,Yes,No,Cross-border payment,1706814,28,0.21,Yes,No,No,Yes,Yes,Yes,66.54,49.0,85.0,14,54.06,50,0,45.46,Medium,Compliance review
+C0076,Client_0076 Ltd,Hong Kong,Southeast Asia,Trading,1,5,No,No,Cross-border payment,124446,29,0.59,No,No,No,Yes,Yes,Yes,23.74,36.0,45.0,100,41.5,0,0,37.25,High,Enhanced due diligence
+C0077,Client_0077 Ltd,Hong Kong,Offshore Financial Centre,FinTech,30,1,Yes,No,Corporate account,600140,30,0.16,No,No,No,No,Yes,Yes,5.15,46.0,55.0,14,34.53,0,45,30.96,Low,Standard onboarding
+C0078,Client_0078 Ltd,United Kingdom,Southeast Asia,Import/Export,19,1,Yes,No,Virtual account,776431,23,0.5,No,No,No,Yes,No,Yes,34.25,30.0,50.0,14,48.85,0,35,28.87,Low,Standard onboarding
+C0079,Client_0079 Ltd,United Kingdom,Offshore Financial Centre,FinTech,8,2,Yes,No,Investment product access,491220,23,0.53,No,No,No,Yes,Yes,Yes,6.85,40.0,55.0,28,36.62,0,0,27.77,Low,Standard onboarding
+C0080,Client_0080 Ltd,British Virgin Islands,Hong Kong,Trading,23,2,Yes,No,Virtual account,92874,35,0.34,No,No,No,No,Yes,Yes,42.32,54.0,45.0,28,32.96,0,45,32.84,Low,Standard onboarding
+C0081,Client_0081 Ltd,United Kingdom,Southeast Asia,Trading,28,2,No,No,Virtual account,992278,26,0.8,No,No,No,Yes,Yes,Yes,24.83,30.0,45.0,73,54.47,0,0,34.59,High,Enhanced due diligence
+C0082,Client_0082 Ltd,Singapore,Southeast Asia,Online Gaming,9,2,Yes,No,Trade finance,830119,22,0.13,Yes,No,No,Yes,No,Yes,0.0,30.0,80.0,28,32.75,50,35,42.25,Medium,Compliance review
+C0083,Client_0083 Ltd,British Virgin Islands,Mainland China,Online Gaming,24,3,Yes,No,Trade finance,442230,28,0.19,No,No,No,No,Yes,No,80.19,56.0,80.0,42,42.79,0,75,45.56,Medium,Compliance review
+C0084,Client_0084 Ltd,Mainland China,Hong Kong,Professional Services,24,1,Yes,No,Trade finance,297851,23,0.43,No,No,No,Yes,Yes,Yes,30.17,33.0,35.0,14,38.78,0,0,21.71,Low,Standard onboarding
+C0085,Client_0085 Ltd,Mainland China,Offshore Financial Centre,Charity/Non-profit,16,2,Yes,No,FX service,304403,26,0.57,No,No,Yes,Yes,Yes,No,5.97,49.0,65.0,28,37.44,60,30,46.24,Medium,Compliance review
+C0086,Client_0086 Ltd,Mainland China,Europe,Real Estate,19,3,Yes,No,Investment product access,224418,30,0.68,No,No,No,Yes,No,No,61.76,31.0,60.0,42,51.35,0,65,38.27,Low,Standard onboarding
+C0087,Client_0087 Ltd,United Arab Emirates,Mainland China,Professional Services,9,4,Yes,No,Trade finance,460830,25,0.62,No,No,No,Yes,No,No,25.97,41.0,35.0,56,42.69,0,65,36.89,Low,Standard onboarding
+C0088,Client_0088 Ltd,Singapore,Hong Kong,Professional Services,28,2,Yes,Yes,FX service,250480,29,0.45,No,No,No,Yes,Yes,Yes,65.98,44.0,35.0,28,46.45,0,0,27.54,Low,Standard onboarding
+C0089,Client_0089 Ltd,Mainland China,Mainland China,Import/Export,30,2,Yes,No,Trade finance,103930,27,0.6,Yes,No,No,Yes,Yes,Yes,25.87,35.0,50.0,28,42.17,50,0,37.13,Low,Standard onboarding
+C0090,Client_0090 Ltd,Singapore,Mainland China,Import/Export,30,1,Yes,No,Cross-border payment,85085,37,0.09,No,No,No,Yes,Yes,Yes,30.1,26.0,50.0,14,24.27,0,0,19.65,Low,Standard onboarding
+C0091,Client_0091 Ltd,Mainland China,Offshore Financial Centre,Trading,23,1,Yes,No,Cross-border payment,114458,25,0.17,No,No,No,No,No,Yes,49.59,49.0,45.0,14,36.17,0,80,33.88,Low,Standard onboarding
+C0092,Client_0092 Ltd,United Arab Emirates,Southeast Asia,FinTech,2,1,Yes,No,Cross-border payment,303195,25,0.11,Yes,No,No,Yes,No,Yes,55.05,45.0,55.0,14,35.76,50,35,40.0,Medium,Compliance review
+C0093,Client_0093 Ltd,Singapore,Hong Kong,Trading,11,3,Yes,No,Investment product access,236344,30,0.34,No,No,Yes,Yes,No,Yes,58.91,24.0,45.0,42,42.28,60,35,41.81,Medium,Compliance review
+C0094,Client_0094 Ltd,Hong Kong,Southeast Asia,Trading,14,1,Yes,No,Trade finance,301144,37,0.41,No,No,No,Yes,Yes,Yes,40.03,36.0,45.0,14,40.26,0,0,24.1,Low,Standard onboarding
+C0095,Client_0095 Ltd,Hong Kong,Mainland China,FinTech,29,3,Yes,No,Virtual account,400638,31,0.14,No,No,No,No,Yes,Yes,53.63,32.0,55.0,42,36.23,0,45,32.7,Low,Standard onboarding
+C0096,Client_0096 Ltd,United Kingdom,Hong Kong,Import/Export,17,1,Yes,No,Corporate account,129661,29,0.44,No,No,No,Yes,Yes,Yes,58.4,24.0,50.0,14,44.68,0,0,23.34,Low,Standard onboarding
+C0097,Client_0097 Ltd,Hong Kong,Europe,Trading,17,4,Yes,No,Cross-border payment,1051428,22,0.3,No,No,No,Yes,No,Yes,46.41,28.0,45.0,56,46.28,0,35,33.51,Low,Standard onboarding
+C0098,Client_0098 Ltd,Mainland China,Europe,Professional Services,5,3,Yes,No,Cross-border payment,185775,26,0.31,No,No,No,Yes,Yes,Yes,38.86,31.0,35.0,42,37.52,0,0,25.25,Low,Standard onboarding
+C0099,Client_0099 Ltd,Mainland China,High-Risk Region,Crypto-related,24,1,Yes,Yes,Virtual account,157404,23,0.39,No,No,No,Yes,Yes,Yes,10.2,77.0,85.0,14,33.79,0,0,37.01,Low,Standard onboarding
+C0100,Client_0100 Ltd,High-Risk Jurisdiction A,Europe,Manufacturing,11,1,Yes,Yes,Trade finance,393323,32,0.33,No,No,No,Yes,Yes,Yes,55.18,84.0,25.0,14,41.29,0,0,30.91,Low,Standard onboarding
+C0101,Client_0101 Ltd,Cayman Islands,Southeast Asia,Manufacturing,3,1,Yes,No,Investment product access,38696,33,0.31,No,No,No,No,Yes,Yes,42.93,57.0,25.0,14,32.34,0,45,28.22,Low,Standard onboarding
+C0102,Client_0102 Ltd,United Arab Emirates,Middle East,Trading,30,4,Yes,No,Cross-border payment,110135,31,0.09,No,No,No,Yes,No,Yes,32.9,49.0,45.0,56,30.83,0,35,34.62,Low,Standard onboarding
+C0103,Client_0103 Ltd,Hong Kong,Offshore Financial Centre,Professional Services,6,1,Yes,No,Corporate account,647629,23,0.13,No,No,No,Yes,Yes,Yes,70.11,46.0,35.0,14,46.77,0,0,25.9,Low,Standard onboarding
+C0104,Client_0104 Ltd,High-Risk Jurisdiction A,Europe,Professional Services,1,2,Yes,Yes,Virtual account,42727,23,0.09,No,No,No,Yes,Yes,Yes,10.59,84.0,35.0,28,20.37,0,0,30.32,Low,Standard onboarding
+C0105,Client_0105 Ltd,British Virgin Islands,High-Risk Region,Manufacturing,3,2,Yes,Yes,Cross-border payment,742349,23,0.18,No,No,No,Yes,Yes,Yes,78.17,98.0,25.0,28,49.63,0,0,37.48,Low,Standard onboarding
+C0106,Client_0106 Ltd,United Arab Emirates,Middle East,Professional Services,14,3,Yes,No,Trade finance,1100347,28,0.51,No,No,No,Yes,Yes,No,41.51,49.0,35.0,42,50.55,0,30,34.46,Low,Standard onboarding
+C0107,Client_0107 Ltd,Singapore,Offshore Financial Centre,Manufacturing,4,2,Yes,No,Investment product access,167803,30,0.18,No,No,Yes,Yes,Yes,No,48.99,40.0,25.0,28,36.3,60,30,38.21,Low,Standard onboarding
+C0108,Client_0108 Ltd,Hong Kong,Mainland China,Import/Export,26,2,Yes,No,Trade finance,325076,37,0.25,No,No,No,Yes,Yes,Yes,33.31,32.0,50.0,28,34.91,0,0,25.08,Low,Standard onboarding
+C0109,Client_0109 Ltd,Mainland China,Europe,Charity/Non-profit,16,5,No,No,Trade finance,743473,35,0.39,No,No,No,Yes,Yes,Yes,5.32,31.0,65.0,100,40.31,0,0,39.01,High,Enhanced due diligence
+C0110,Client_0110 Ltd,Cayman Islands,Southeast Asia,Manufacturing,10,1,Yes,Yes,Trade finance,152240,30,0.31,No,No,No,Yes,Yes,Yes,38.93,77.0,25.0,14,37.54,0,0,28.76,Low,Standard onboarding
+C0111,Client_0111 Ltd,Singapore,Southeast Asia,Manufacturing,1,3,Yes,No,Trade finance,578258,27,0.22,No,No,No,Yes,Yes,Yes,49.36,30.0,25.0,42,44.87,0,0,25.02,Low,Standard onboarding
+C0112,Client_0112 Ltd,Mainland China,Europe,Import/Export,15,1,Yes,Yes,Corporate account,124101,29,0.4,No,No,No,Yes,No,Yes,56.88,51.0,50.0,14,43.38,0,35,31.98,Low,Standard onboarding
+C0113,Client_0113 Ltd,Hong Kong,High-Risk Region,FinTech,5,2,Yes,Yes,Corporate account,150602,16,0.38,No,No,No,Yes,Yes,No,37.64,74.0,55.0,28,39.03,0,30,38.06,Low,Standard onboarding
+C0114,Client_0114 Ltd,United Kingdom,High-Risk Region,Online Gaming,30,4,Yes,Yes,Trade finance,109170,30,0.5,Yes,No,Yes,Yes,Yes,Yes,0.0,68.0,80.0,56,34.5,100,0,60.9,EDD Required,Escalate to compliance team
+C0115,Client_0115 Ltd,Mainland China,Hong Kong,Charity/Non-profit,9,3,Yes,No,Virtual account,342028,36,0.21,No,No,No,No,Yes,Yes,8.08,33.0,65.0,42,28.87,0,45,32.92,Low,Standard onboarding
+C0116,Client_0116 Ltd,Cayman Islands,Europe,Manufacturing,15,3,Yes,No,Cross-border payment,772950,35,0.25,No,No,No,No,Yes,Yes,87.14,49.0,25.0,42,53.18,0,45,34.99,Low,Standard onboarding
+C0117,Client_0117 Ltd,United Arab Emirates,Middle East,Manufacturing,1,1,Yes,No,Cross-border payment,201973,24,0.3,No,No,No,No,Yes,No,17.96,49.0,25.0,14,33.09,0,75,29.77,Low,Standard onboarding
+C0118,Client_0118 Ltd,United Arab Emirates,Hong Kong,Professional Services,4,2,Yes,No,FX service,68101,25,0.19,No,No,No,No,Yes,Yes,73.4,39.0,35.0,28,35.43,0,45,28.84,Low,Standard onboarding
+C0119,Client_0119 Ltd,Singapore,Mainland China,Trading,7,2,Yes,No,Investment product access,82231,23,0.04,No,No,No,Yes,Yes,Yes,21.45,26.0,45.0,28,21.29,0,0,20.41,Low,Standard onboarding
+C0120,Client_0120 Ltd,United Kingdom,Mainland China,Crypto-related,2,2,Yes,No,Cross-border payment,360267,23,0.4,Yes,No,No,Yes,Yes,Yes,37.99,26.0,85.0,28,39.6,50,0,40.07,Medium,Compliance review
+C0121,Client_0121 Ltd,United Kingdom,Middle East,Real Estate,22,2,Yes,No,Cross-border payment,1535116,29,0.59,No,No,No,Yes,No,Yes,55.75,34.0,60.0,28,61.4,0,35,35.78,Low,Standard onboarding
+C0122,Client_0122 Ltd,United Kingdom,Southeast Asia,Manufacturing,29,1,Yes,No,FX service,359952,33,0.31,No,Yes,No,No,Yes,Yes,23.96,30.0,25.0,14,34.54,100,45,43.26,EDD Required,Escalate to compliance team
+C0123,Client_0123 Ltd,Mainland China,High-Risk Region,Professional Services,30,1,Yes,Yes,Corporate account,164901,29,0.3,No,No,No,Yes,Yes,No,77.03,77.0,35.0,14,44.91,0,30,34.73,Low,Standard onboarding
+C0124,Client_0124 Ltd,Singapore,Southeast Asia,Manufacturing,8,1,Yes,Yes,Cross-border payment,522397,30,0.2,No,No,No,Yes,No,Yes,43.67,50.0,25.0,14,43.23,0,35,28.0,Low,Standard onboarding
+C0125,Client_0125 Ltd,Mainland China,High-Risk Region,Import/Export,24,2,Yes,Yes,Trade finance,191090,22,0.57,No,No,Yes,Yes,Yes,Yes,52.14,77.0,50.0,28,46.68,60,0,48.44,Medium,Compliance review
+C0126,Client_0126 Ltd,Singapore,Hong Kong,FinTech,16,1,Yes,No,Corporate account,166328,25,0.07,No,No,No,Yes,Yes,Yes,36.11,24.0,55.0,14,30.97,0,0,21.34,Low,Standard onboarding
+C0127,Client_0127 Ltd,Hong Kong,Middle East,Import/Export,2,4,Yes,Yes,Trade finance,93110,37,0.55,No,No,No,Yes,Yes,Yes,56.49,60.0,50.0,56,41.05,0,0,36.11,Low,Standard onboarding
+C0128,Client_0128 Ltd,Mainland China,Mainland China,Real Estate,3,2,No,No,Cross-border payment,992963,30,0.56,No,No,No,Yes,Yes,No,76.73,35.0,60.0,73,58.85,0,30,41.72,High,Enhanced due diligence
+C0129,Client_0129 Ltd,Mainland China,Southeast Asia,Real Estate,17,1,Yes,Yes,Cross-border payment,20000,24,0.3,No,No,No,Yes,Yes,Yes,39.11,59.0,60.0,14,31.32,0,0,29.16,Low,Standard onboarding
+C0130,Client_0130 Ltd,United Kingdom,Middle East,Charity/Non-profit,13,3,No,No,Trade finance,539209,25,0.19,No,No,No,No,Yes,Yes,80.05,34.0,65.0,87,50.26,0,45,44.15,High,Enhanced due diligence
+C0131,Client_0131 Ltd,Mainland China,Offshore Financial Centre,Charity/Non-profit,1,3,Yes,No,FX service,152704,27,0.46,No,No,Yes,Yes,No,Yes,28.54,49.0,65.0,42,39.21,60,35,49.19,Medium,Compliance review
+C0132,Client_0132 Ltd,High-Risk Jurisdiction A,Middle East,Import/Export,28,1,Yes,Yes,Virtual account,161080,28,0.45,No,No,No,Yes,No,Yes,58.81,96.0,50.0,14,45.01,0,35,41.3,Medium,Compliance review
+C0133,Client_0133 Ltd,United Kingdom,Mainland China,Manufacturing,22,1,No,No,FX service,1318909,26,0.36,No,No,No,Yes,No,No,52.76,26.0,25.0,59,49.05,0,65,34.11,High,Enhanced due diligence
+C0134,Client_0134 Ltd,Hong Kong,Hong Kong,Real Estate,16,1,Yes,No,Corporate account,118880,22,0.08,No,No,No,Yes,Yes,Yes,18.49,30.0,60.0,14,27.7,0,0,22.64,Low,Standard onboarding
+C0135,Client_0135 Ltd,United Kingdom,Mainland China,Charity/Non-profit,30,1,Yes,No,Investment product access,122999,27,0.61,No,No,Yes,Yes,Yes,Yes,46.7,26.0,65.0,14,46.59,60,0,38.37,Low,Standard onboarding
+C0136,Client_0136 Ltd,Mainland China,Mainland China,Trading,30,3,Yes,Yes,Trade finance,213119,38,0.27,No,No,No,Yes,No,No,42.16,55.0,45.0,42,37.18,0,65,37.99,Low,Standard onboarding
+C0137,Client_0137 Ltd,High-Risk Jurisdiction A,Europe,Import/Export,30,5,Yes,Yes,Trade finance,367268,33,0.42,No,No,No,Yes,No,Yes,23.23,84.0,50.0,70,37.15,0,35,45.73,Medium,Compliance review
+C0138,Client_0138 Ltd,Singapore,Europe,Import/Export,8,1,No,No,Investment product access,156083,38,0.06,Yes,No,Yes,Yes,Yes,Yes,49.88,22.0,50.0,59,33.48,100,0,47.45,High,Enhanced due diligence
+C0139,Client_0139 Ltd,British Virgin Islands,Middle East,Manufacturing,27,3,Yes,No,Cross-border payment,50319,27,0.08,No,No,No,Yes,No,Yes,45.22,64.0,25.0,42,27.04,0,35,31.76,Low,Standard onboarding
+C0140,Client_0140 Ltd,Mainland China,Offshore Financial Centre,Real Estate,16,1,Yes,No,Corporate account,102161,25,0.11,No,No,No,No,No,Yes,40.4,49.0,60.0,14,32.83,0,80,35.47,Low,Standard onboarding
+C0141,Client_0141 Ltd,Singapore,Europe,Trading,22,2,Yes,No,Corporate account,874436,31,0.44,No,No,No,Yes,Yes,Yes,40.49,22.0,45.0,28,48.6,0,0,25.07,Low,Standard onboarding
+C0142,Client_0142 Ltd,Singapore,Middle East,Professional Services,26,3,Yes,No,Cross-border payment,261654,29,0.57,Yes,No,No,Yes,Yes,Yes,40.02,34.0,35.0,42,44.25,50,0,37.2,Low,Standard onboarding
+C0143,Client_0143 Ltd,High-Risk Jurisdiction A,Mainland China,Professional Services,5,2,No,Yes,Trade finance,381203,34,0.07,Yes,No,Yes,Yes,Yes,Yes,33.91,88.0,35.0,73,30.53,100,0,59.91,High,Enhanced due diligence
+C0144,Client_0144 Ltd,United Kingdom,Mainland China,Professional Services,14,1,Yes,No,Cross-border payment,186947,22,0.35,No,No,No,Yes,Yes,Yes,45.08,26.0,35.0,14,39.77,0,0,20.5,Low,Standard onboarding
+C0145,Client_0145 Ltd,Singapore,Europe,Import/Export,4,2,Yes,No,Cross-border payment,125555,28,0.6,No,No,No,No,Yes,Yes,27.83,22.0,50.0,28,42.57,0,45,29.11,Low,Standard onboarding
+C0146,Client_0146 Ltd,Hong Kong,Offshore Financial Centre,Trading,9,5,Yes,No,Trade finance,1299603,22,0.05,No,No,No,Yes,Yes,Yes,100.0,46.0,45.0,70,50.75,0,0,36.6,Low,Standard onboarding
+C0147,Client_0147 Ltd,Hong Kong,Mainland China,Real Estate,13,1,Yes,No,Trade finance,201150,30,0.6,No,No,No,Yes,Yes,Yes,10.99,32.0,60.0,14,39.2,0,0,25.34,Low,Standard onboarding
+C0148,Client_0148 Ltd,Singapore,Southeast Asia,Professional Services,26,1,Yes,No,Corporate account,155847,17,0.22,No,No,No,Yes,No,Yes,29.14,30.0,35.0,14,33.33,0,35,23.52,Low,Standard onboarding
+C0149,Client_0149 Ltd,Singapore,Europe,Import/Export,26,1,Yes,No,Virtual account,726608,30,0.64,No,No,No,Yes,No,Yes,30.87,22.0,50.0,14,51.67,0,35,27.83,Low,Standard onboarding
+C0150,Client_0150 Ltd,Mainland China,Mainland China,Crypto-related,12,2,Yes,No,Corporate account,117906,27,0.25,No,No,Yes,Yes,Yes,Yes,86.89,35.0,85.0,28,45.63,60,0,45.08,Medium,Compliance review
+C0151,Client_0151 Ltd,British Virgin Islands,Hong Kong,Manufacturing,10,2,Yes,No,Trade finance,133957,29,0.37,No,No,Yes,Yes,Yes,Yes,12.96,54.0,25.0,28,33.84,60,0,37.52,Low,Standard onboarding
+C0152,Client_0152 Ltd,Cayman Islands,Offshore Financial Centre,Crypto-related,16,3,Yes,No,Trade finance,245302,27,0.28,No,No,No,Yes,Yes,Yes,51.37,67.0,85.0,42,39.27,0,0,40.3,Medium,Compliance review
+C0153,Client_0153 Ltd,Mainland China,Europe,Manufacturing,28,3,Yes,No,Trade finance,242867,25,0.18,No,No,No,Yes,Yes,Yes,47.46,31.0,25.0,42,35.99,0,0,23.45,Low,Standard onboarding
+C0154,Client_0154 Ltd,United Kingdom,Mainland China,Manufacturing,30,4,No,No,Cross-border payment,314774,23,0.17,No,No,No,Yes,Yes,Yes,49.34,26.0,25.0,100,36.12,0,0,31.17,High,Enhanced due diligence
+C0155,Client_0155 Ltd,Mainland China,Offshore Financial Centre,FinTech,7,3,Yes,No,Investment product access,1966310,35,0.26,No,No,Yes,Yes,Yes,Yes,69.2,49.0,55.0,42,55.84,60,0,47.52,Medium,Compliance review
+C0156,Client_0156 Ltd,United Arab Emirates,Hong Kong,Manufacturing,6,1,Yes,No,Trade finance,339846,17,0.38,No,No,No,Yes,No,Yes,68.75,39.0,25.0,14,45.25,0,35,26.2,Low,Standard onboarding
+C0157,Client_0157 Ltd,Hong Kong,Offshore Financial Centre,Manufacturing,22,2,Yes,No,Cross-border payment,22515,30,0.56,Yes,No,No,Yes,Yes,Yes,32.08,46.0,25.0,28,36.42,50,0,34.43,Low,Standard onboarding
+C0158,Client_0158 Ltd,United Kingdom,Hong Kong,Manufacturing,10,1,Yes,No,Virtual account,336482,25,0.26,Yes,No,No,Yes,Yes,Yes,46.27,24.0,25.0,14,37.75,50,0,28.2,Low,Standard onboarding
+C0159,Client_0159 Ltd,United Arab Emirates,Southeast Asia,Import/Export,6,1,Yes,No,Trade finance,252175,25,0.6,No,No,No,Yes,Yes,Yes,0.99,45.0,50.0,14,37.2,0,0,26.04,Low,Standard onboarding
+C0160,Client_0160 Ltd,United Arab Emirates,Hong Kong,Professional Services,1,4,Yes,No,Cross-border payment,253584,36,0.6,No,No,No,Yes,No,Yes,44.18,39.0,35.0,56,45.84,0,35,34.12,Low,Standard onboarding
+C0161,Client_0161 Ltd,Mainland China,Hong Kong,Manufacturing,13,3,Yes,No,Cross-border payment,310503,36,0.37,No,No,No,Yes,Yes,Yes,24.53,33.0,25.0,42,36.16,0,0,23.88,Low,Standard onboarding
+C0162,Client_0162 Ltd,Cayman Islands,Offshore Financial Centre,Real Estate,12,5,Yes,No,FX service,235937,30,0.32,No,No,No,Yes,Yes,Yes,37.9,67.0,60.0,70,37.58,0,0,40.42,Medium,Compliance review
+C0163,Client_0163 Ltd,Hong Kong,Mainland China,Professional Services,17,2,Yes,No,Corporate account,230358,28,0.43,No,No,No,Yes,Yes,Yes,4.92,32.0,35.0,28,33.73,0,0,22.6,Low,Standard onboarding
+C0164,Client_0164 Ltd,Mainland China,Mainland China,Manufacturing,7,2,Yes,No,Cross-border payment,448222,18,0.13,Yes,Yes,Yes,Yes,Yes,Yes,50.91,35.0,25.0,28,35.43,100,0,42.04,EDD Required,Escalate to compliance team
+C0165,Client_0165 Ltd,United Kingdom,Hong Kong,Manufacturing,22,2,Yes,No,Investment product access,141198,25,0.14,Yes,No,No,Yes,Yes,Yes,4.68,24.0,25.0,28,26.44,50,0,28.04,Low,Standard onboarding
+C0166,Client_0166 Ltd,Hong Kong,Europe,Crypto-related,21,1,Yes,No,Virtual account,94119,27,0.26,No,No,No,Yes,Yes,No,45.26,28.0,85.0,14,31.55,0,30,29.76,Low,Standard onboarding
+C0167,Client_0167 Ltd,British Virgin Islands,Middle East,Professional Services,14,1,Yes,No,Virtual account,4994168,21,0.24,Yes,No,Yes,Yes,Yes,Yes,15.02,64.0,35.0,14,44.5,100,0,49.05,EDD Required,Escalate to compliance team
+C0168,Client_0168 Ltd,British Virgin Islands,High-Risk Region,FinTech,6,2,Yes,Yes,Cross-border payment,118675,30,0.41,No,No,No,Yes,Yes,Yes,23.31,98.0,55.0,28,36.91,0,0,39.43,Low,Standard onboarding
+C0169,Client_0169 Ltd,Hong Kong,Hong Kong,Professional Services,16,1,Yes,No,Cross-border payment,268376,26,0.27,Yes,No,Yes,Yes,Yes,Yes,67.4,30.0,35.0,14,42.23,100,0,41.8,EDD Required,Escalate to compliance team
+C0170,Client_0170 Ltd,High-Risk Jurisdiction A,Hong Kong,Manufacturing,21,4,No,Yes,Virtual account,54412,21,0.68,No,No,No,Yes,Yes,Yes,54.93,86.0,25.0,100,43.99,0,0,44.75,High,Enhanced due diligence
+C0171,Client_0171 Ltd,Hong Kong,Mainland China,Import/Export,12,1,Yes,No,Trade finance,272793,31,0.11,No,No,No,Yes,Yes,Yes,67.28,32.0,50.0,14,38.21,0,0,23.64,Low,Standard onboarding
+C0172,Client_0172 Ltd,Singapore,Southeast Asia,Real Estate,8,1,Yes,No,FX service,95490,34,0.36,No,No,No,Yes,Yes,Yes,76.31,30.0,60.0,14,40.26,0,0,25.15,Low,Standard onboarding
+C0173,Client_0173 Ltd,Hong Kong,High-Risk Region,Trading,16,3,Yes,Yes,Corporate account,155987,22,0.25,No,No,No,Yes,Yes,Yes,25.0,74.0,45.0,42,33.25,0,0,34.5,Low,Standard onboarding
+C0174,Client_0174 Ltd,High-Risk Jurisdiction A,Europe,Professional Services,11,1,Yes,Yes,Cross-border payment,690426,23,0.55,No,No,No,Yes,No,Yes,74.98,84.0,35.0,14,58.25,0,35,39.3,EDD Required,Escalate to compliance team
+C0175,Client_0175 Ltd,Mainland China,Southeast Asia,Import/Export,13,4,Yes,No,Corporate account,389263,28,0.7,No,No,No,Yes,No,Yes,9.76,39.0,50.0,56,41.45,0,35,35.49,Low,Standard onboarding
+C0176,Client_0176 Ltd,Mainland China,Hong Kong,Professional Services,11,3,Yes,No,Investment product access,428656,30,0.15,No,No,No,Yes,Yes,Yes,58.41,33.0,35.0,42,37.43,0,0,25.64,Low,Standard onboarding
+C0177,Client_0177 Ltd,Singapore,Offshore Financial Centre,Import/Export,10,1,Yes,No,Corporate account,41307,36,0.06,No,No,No,Yes,Yes,Yes,31.15,40.0,50.0,14,23.73,0,0,22.35,Low,Standard onboarding
+C0178,Client_0178 Ltd,High-Risk Jurisdiction B,Southeast Asia,Trading,22,3,Yes,Yes,Trade finance,1524070,30,0.24,No,No,No,Yes,Yes,Yes,21.53,95.0,45.0,42,45.81,0,0,41.21,Medium,Compliance review
+C0179,Client_0179 Ltd,Cayman Islands,Mainland China,Trading,14,2,No,No,Virtual account,73727,21,0.34,No,No,No,Yes,No,Yes,55.52,53.0,45.0,73,35.6,0,35,38.92,High,Enhanced due diligence
+C0180,Client_0180 Ltd,United Arab Emirates,Hong Kong,Trading,14,3,Yes,No,FX service,1119688,27,0.16,No,No,No,Yes,Yes,Yes,62.79,39.0,45.0,42,46.06,0,0,30.06,Low,Standard onboarding
+C0181,Client_0181 Ltd,Cayman Islands,Mainland China,Professional Services,20,3,Yes,No,Corporate account,674377,32,0.24,No,No,No,Yes,Yes,No,62.14,53.0,35.0,42,47.93,0,30,34.74,Low,Standard onboarding
+C0182,Client_0182 Ltd,Cayman Islands,Mainland China,Manufacturing,11,3,Yes,No,Virtual account,432498,24,0.26,No,No,No,Yes,Yes,Yes,46.73,53.0,25.0,42,37.85,0,0,28.22,Low,Standard onboarding
+C0183,Client_0183 Ltd,Singapore,Mainland China,Manufacturing,4,2,No,No,Corporate account,103261,22,0.55,No,No,No,Yes,No,Yes,44.9,26.0,25.0,73,44.73,0,35,32.35,High,Enhanced due diligence
+C0184,Client_0184 Ltd,Hong Kong,Southeast Asia,Manufacturing,26,1,Yes,Yes,Trade finance,282544,22,0.11,No,No,Yes,Yes,Yes,Yes,53.59,56.0,25.0,14,35.47,60,0,36.14,Low,Standard onboarding
+C0185,Client_0185 Ltd,British Virgin Islands,Europe,Manufacturing,2,3,Yes,No,Cross-border payment,151612,18,0.19,No,No,No,Yes,Yes,Yes,48.68,52.0,25.0,42,36.49,0,0,27.75,Low,Standard onboarding
+C0186,Client_0186 Ltd,United Kingdom,Hong Kong,Professional Services,18,5,Yes,No,Cross-border payment,249956,27,0.24,No,No,Yes,No,Yes,Yes,53.91,24.0,35.0,70,38.78,60,45,44.81,Medium,Compliance review
+C0187,Client_0187 Ltd,Hong Kong,Southeast Asia,Import/Export,8,2,Yes,No,FX service,189118,26,0.36,No,No,No,Yes,Yes,Yes,46.49,36.0,50.0,28,40.3,0,0,26.96,Low,Standard onboarding
+C0188,Client_0188 Ltd,Mainland China,High-Risk Region,Charity/Non-profit,7,3,Yes,Yes,FX service,31615,26,0.54,No,No,No,Yes,Yes,Yes,60.54,77.0,65.0,42,41.61,0,0,39.77,Low,Standard onboarding
+C0189,Client_0189 Ltd,United Arab Emirates,Middle East,Manufacturing,2,2,Yes,No,FX service,745480,25,0.29,No,No,No,Yes,Yes,Yes,6.2,49.0,25.0,28,37.99,0,0,25.35,Low,Standard onboarding
+C0190,Client_0190 Ltd,Hong Kong,Southeast Asia,Real Estate,28,3,Yes,Yes,Trade finance,223886,20,0.24,Yes,No,No,Yes,No,Yes,39.11,56.0,60.0,42,35.82,50,35,47.16,Medium,Compliance review
+C0191,Client_0191 Ltd,High-Risk Jurisdiction A,Hong Kong,Import/Export,13,5,No,Yes,Corporate account,149522,20,0.11,No,No,No,Yes,No,Yes,11.56,86.0,50.0,100,27.06,0,35,48.61,High,Enhanced due diligence
+C0192,Client_0192 Ltd,Hong Kong,Offshore Financial Centre,Import/Export,11,1,Yes,No,Investment product access,138645,28,0.34,No,No,No,Yes,Yes,Yes,48.09,46.0,50.0,14,40.12,0,0,26.82,Low,Standard onboarding
+C0193,Client_0193 Ltd,Mainland China,Mainland China,Crypto-related,23,1,Yes,No,Cross-border payment,347479,21,0.23,No,No,No,Yes,No,Yes,78.12,35.0,85.0,14,43.37,0,35,34.02,EDD Required,Escalate to compliance team
+C0194,Client_0194 Ltd,British Virgin Islands,Hong Kong,Charity/Non-profit,2,2,Yes,No,Corporate account,99334,23,0.17,No,No,No,Yes,Yes,Yes,31.57,54.0,65.0,28,26.56,0,0,30.06,Low,Standard onboarding
+C0195,Client_0195 Ltd,Mainland China,Offshore Financial Centre,Crypto-related,17,2,Yes,No,Corporate account,25459,26,0.22,No,No,No,Yes,Yes,Yes,44.8,49.0,85.0,28,30.46,0,0,32.84,Low,Standard onboarding
+C0196,Client_0196 Ltd,Mainland China,Southeast Asia,Manufacturing,15,2,Yes,No,FX service,364809,31,0.17,No,No,No,Yes,Yes,Yes,58.64,39.0,25.0,28,37.98,0,0,23.35,Low,Standard onboarding
+C0197,Client_0197 Ltd,United Kingdom,Middle East,Trading,17,1,Yes,No,Cross-border payment,408033,22,0.16,No,No,No,Yes,No,Yes,0.0,34.0,45.0,14,26.0,0,35,24.35,Low,Standard onboarding
+C0198,Client_0198 Ltd,Cayman Islands,Southeast Asia,Real Estate,4,2,Yes,Yes,Corporate account,198862,27,0.2,No,No,No,Yes,Yes,Yes,30.51,77.0,60.0,28,33.1,0,0,35.22,Low,Standard onboarding
+C0199,Client_0199 Ltd,Mainland China,Europe,Trading,29,2,Yes,No,Investment product access,77041,21,0.23,No,No,Yes,No,Yes,Yes,50.02,31.0,45.0,28,31.75,60,45,40.0,Medium,Compliance review
+C0200,Client_0200 Ltd,Hong Kong,Hong Kong,Real Estate,8,2,Yes,No,Corporate account,265385,25,0.2,No,No,No,Yes,Yes,Yes,0.0,30.0,60.0,28,27.0,0,0,24.6,Low,Standard onboarding
+C0201,Client_0201 Ltd,British Virgin Islands,Hong Kong,FinTech,21,3,Yes,No,Investment product access,56132,27,0.48,No,No,No,No,Yes,Yes,20.51,54.0,55.0,42,32.1,0,45,36.27,Low,Standard onboarding
+C0202,Client_0202 Ltd,High-Risk Jurisdiction B,Hong Kong,FinTech,23,3,Yes,Yes,Investment product access,86922,28,0.3,No,No,No,No,Yes,Yes,66.22,89.0,55.0,42,36.74,0,45,44.2,EDD Required,Escalate to compliance team
+C0203,Client_0203 Ltd,Singapore,Mainland China,Professional Services,11,2,Yes,No,Trade finance,114611,20,0.11,No,No,Yes,Yes,Yes,Yes,64.07,26.0,35.0,28,37.56,60,0,34.16,Low,Standard onboarding
+C0204,Client_0204 Ltd,Mainland China,Offshore Financial Centre,Real Estate,4,3,Yes,No,FX service,564637,28,0.15,No,No,No,Yes,Yes,Yes,50.24,49.0,60.0,42,43.3,0,0,33.76,Low,Standard onboarding
+C0205,Client_0205 Ltd,Mainland China,Hong Kong,Manufacturing,9,2,No,Yes,FX service,168955,24,0.16,No,No,No,Yes,Yes,Yes,61.41,53.0,25.0,73,38.28,0,0,32.96,High,Enhanced due diligence
+C0206,Client_0206 Ltd,Hong Kong,Southeast Asia,Manufacturing,25,2,Yes,No,Investment product access,155148,30,0.91,No,No,No,No,No,Yes,46.73,36.0,25.0,28,54.1,0,80,33.97,Low,Standard onboarding
+C0207,Client_0207 Ltd,Mainland China,Middle East,FinTech,28,2,No,No,Cross-border payment,1714604,27,0.24,No,No,No,Yes,Yes,Yes,54.22,43.0,55.0,73,52.34,0,0,38.27,High,Enhanced due diligence
+C0208,Client_0208 Ltd,United Arab Emirates,Middle East,Import/Export,29,1,No,No,Trade finance,345401,30,0.31,No,No,Yes,Yes,No,Yes,35.06,49.0,50.0,59,36.76,60,35,49.0,High,Enhanced due diligence
+C0209,Client_0209 Ltd,Mainland China,Southeast Asia,Trading,7,1,Yes,Yes,Virtual account,340781,22,0.06,No,No,No,No,No,Yes,44.55,59.0,45.0,14,32.41,0,80,35.13,EDD Required,Escalate to compliance team
+C0210,Client_0210 Ltd,Singapore,Southeast Asia,Import/Export,19,2,Yes,No,Trade finance,167762,26,0.24,No,No,No,No,Yes,Yes,28.09,30.0,50.0,28,33.62,0,45,28.92,Low,Standard onboarding
+C0211,Client_0211 Ltd,United Arab Emirates,High-Risk Region,Professional Services,5,4,No,Yes,Corporate account,133737,25,0.61,No,No,Yes,No,Yes,No,69.8,83.0,35.0,100,51.21,60,75,66.59,EDD Required,Escalate to compliance team
+C0212,Client_0212 Ltd,United Kingdom,Europe,Professional Services,22,3,Yes,No,Trade finance,27271,37,0.2,No,No,No,Yes,Yes,Yes,75.47,22.0,35.0,42,36.09,0,0,23.17,Low,Standard onboarding
+C0213,Client_0213 Ltd,Mainland China,Middle East,FinTech,13,1,Yes,No,Investment product access,639691,26,0.58,No,No,No,Yes,No,Yes,72.36,43.0,55.0,14,58.47,0,35,34.14,EDD Required,Escalate to compliance team
+C0214,Client_0214 Ltd,British Virgin Islands,Offshore Financial Centre,Import/Export,22,2,Yes,No,Virtual account,380146,29,0.16,No,No,No,Yes,Yes,Yes,33.02,70.0,50.0,28,32.6,0,0,32.22,Low,Standard onboarding
+C0215,Client_0215 Ltd,United Arab Emirates,Middle East,Trading,21,1,Yes,No,Trade finance,202974,22,0.3,No,No,No,Yes,Yes,Yes,21.02,49.0,45.0,14,33.7,0,0,25.39,Low,Standard onboarding
+C0216,Client_0216 Ltd,United Arab Emirates,Mainland China,Import/Export,30,3,Yes,Yes,Corporate account,211668,41,0.34,No,No,No,Yes,Yes,Yes,70.09,61.0,50.0,42,50.77,0,0,36.15,Low,Standard onboarding
+C0217,Client_0217 Ltd,Mainland China,Southeast Asia,Trading,15,3,Yes,No,Trade finance,506938,23,0.19,No,No,No,Yes,Yes,Yes,53.97,39.0,45.0,42,45.04,0,0,29.86,Low,Standard onboarding
+C0218,Client_0218 Ltd,Mainland China,Mainland China,FinTech,11,2,Yes,No,FX service,51292,33,0.31,No,No,No,Yes,No,Yes,49.23,35.0,55.0,28,33.6,0,35,29.67,Low,Standard onboarding
+C0219,Client_0219 Ltd,High-Risk Jurisdiction A,Europe,Real Estate,16,2,Yes,Yes,Corporate account,134608,25,0.48,Yes,No,Yes,Yes,No,Yes,28.06,84.0,60.0,28,39.61,100,35,61.42,EDD Required,Escalate to compliance team
+C0220,Client_0220 Ltd,Hong Kong,High-Risk Region,Manufacturing,5,1,No,Yes,Virtual account,77940,25,0.52,No,No,No,Yes,Yes,Yes,51.36,74.0,25.0,59,39.27,0,0,35.25,High,Enhanced due diligence
+C0221,Client_0221 Ltd,Hong Kong,Southeast Asia,Manufacturing,4,2,Yes,No,Cross-border payment,1427606,35,0.63,No,No,No,No,Yes,Yes,18.12,36.0,25.0,28,48.87,0,45,29.42,Low,Standard onboarding
+C0222,Client_0222 Ltd,Singapore,Southeast Asia,Trading,16,4,No,No,Cross-border payment,582833,32,0.27,No,No,No,Yes,Yes,No,55.95,30.0,45.0,100,47.44,0,30,40.24,High,Enhanced due diligence
+C0223,Client_0223 Ltd,United Kingdom,Mainland China,Crypto-related,25,3,Yes,No,Corporate account,26831,24,0.48,No,No,No,Yes,Yes,Yes,72.34,26.0,85.0,42,42.47,0,0,32.74,Low,Standard onboarding
+C0224,Client_0224 Ltd,High-Risk Jurisdiction A,High-Risk Region,FinTech,16,2,Yes,Yes,FX service,53436,29,0.21,No,No,No,Yes,Yes,Yes,77.88,100.0,55.0,28,36.83,0,0,39.82,Low,Standard onboarding
+C0225,Client_0225 Ltd,Hong Kong,Mainland China,Manufacturing,24,2,Yes,Yes,FX service,212703,32,0.66,No,No,Yes,Yes,Yes,Yes,57.59,52.0,25.0,28,50.02,60,0,40.35,Medium,Compliance review
+C0226,Client_0226 Ltd,High-Risk Jurisdiction A,Mainland China,Crypto-related,6,1,Yes,Yes,Cross-border payment,151382,22,0.16,No,No,Yes,Yes,No,Yes,11.6,88.0,85.0,14,28.32,60,35,53.61,Medium,Compliance review
+C0227,Client_0227 Ltd,Mainland China,Hong Kong,Import/Export,14,1,Yes,Yes,Trade finance,64577,27,0.44,No,No,No,Yes,Yes,Yes,46.34,53.0,50.0,14,36.27,0,0,27.45,Low,Standard onboarding
+C0228,Client_0228 Ltd,United Kingdom,Mainland China,Import/Export,19,1,No,No,Virtual account,1697661,25,0.24,No,No,No,Yes,Yes,Yes,89.07,26.0,50.0,59,59.31,0,0,33.41,High,Enhanced due diligence
+C0229,Client_0229 Ltd,United Kingdom,Southeast Asia,Online Gaming,11,2,No,No,Cross-border payment,331884,25,0.19,No,No,No,No,Yes,Yes,22.89,30.0,80.0,73,31.33,0,45,39.72,High,Enhanced due diligence
+C0230,Client_0230 Ltd,Mainland China,Southeast Asia,Manufacturing,1,4,No,No,Trade finance,390357,26,0.12,No,No,No,Yes,Yes,Yes,40.7,39.0,25.0,100,33.14,0,0,33.18,High,Enhanced due diligence
+C0231,Client_0231 Ltd,Mainland China,Hong Kong,Trading,3,2,Yes,Yes,Investment product access,121538,19,0.5,No,No,No,No,Yes,Yes,73.1,53.0,45.0,28,49.12,0,45,35.87,EDD Required,Escalate to compliance team
+C0232,Client_0232 Ltd,Singapore,Mainland China,FinTech,28,1,Yes,No,Cross-border payment,499955,35,0.13,No,No,No,Yes,Yes,Yes,55.58,26.0,55.0,14,36.37,0,0,22.82,Low,Standard onboarding
+C0233,Client_0233 Ltd,High-Risk Jurisdiction A,Mainland China,Manufacturing,19,1,Yes,Yes,Corporate account,165971,21,0.52,No,No,No,No,Yes,Yes,96.56,88.0,25.0,14,54.31,0,45,38.81,EDD Required,Escalate to compliance team
+C0234,Client_0234 Ltd,United Kingdom,Hong Kong,Real Estate,8,1,Yes,No,Trade finance,182893,27,0.48,No,No,No,Yes,No,No,25.88,24.0,60.0,14,39.18,0,65,30.24,Low,Standard onboarding
+C0235,Client_0235 Ltd,High-Risk Jurisdiction A,Mainland China,Trading,8,3,Yes,Yes,Virtual account,447308,32,0.33,No,No,No,Yes,No,Yes,20.23,88.0,45.0,42,34.3,0,35,41.01,Medium,Compliance review
+C0236,Client_0236 Ltd,British Virgin Islands,Europe,Manufacturing,2,2,Yes,Yes,Corporate account,47620,24,0.66,No,No,No,No,Yes,No,68.93,72.0,25.0,28,46.29,0,75,39.11,EDD Required,Escalate to compliance team
+C0237,Client_0237 Ltd,Singapore,Mainland China,Trading,29,3,Yes,No,Virtual account,1199035,26,0.5,No,No,No,No,Yes,No,15.69,26.0,45.0,42,45.14,0,75,34.78,Low,Standard onboarding
+C0238,Client_0238 Ltd,British Virgin Islands,Hong Kong,Import/Export,4,3,Yes,No,Cross-border payment,291382,31,0.07,No,No,No,Yes,Yes,Yes,37.67,54.0,50.0,42,31.28,0,0,30.86,Low,Standard onboarding
+C0239,Client_0239 Ltd,Mainland China,Hong Kong,Manufacturing,23,1,Yes,No,FX service,874095,34,0.36,No,No,No,Yes,Yes,Yes,40.56,33.0,25.0,14,46.61,0,0,21.77,Low,Standard onboarding
+C0240,Client_0240 Ltd,Mainland China,Hong Kong,Manufacturing,8,2,Yes,No,Corporate account,82833,25,0.47,No,No,No,Yes,No,Yes,64.79,33.0,25.0,28,40.71,0,35,26.19,Low,Standard onboarding
+C0241,Client_0241 Ltd,British Virgin Islands,Mainland China,Crypto-related,11,5,No,No,Cross-border payment,96455,35,0.25,No,No,Yes,Yes,No,Yes,55.51,56.0,85.0,100,33.35,60,35,61.12,EDD Required,Escalate to compliance team
+C0242,Client_0242 Ltd,British Virgin Islands,Mainland China,Trading,9,2,Yes,No,Cross-border payment,75970,25,0.3,No,No,Yes,No,Yes,Yes,52.06,56.0,45.0,28,33.91,60,45,45.43,Medium,Compliance review
+C0243,Client_0243 Ltd,Hong Kong,Offshore Financial Centre,Trading,25,1,Yes,Yes,Cross-border payment,311856,32,0.4,No,No,Yes,Yes,No,Yes,33.15,66.0,45.0,14,38.63,60,35,45.28,Medium,Compliance review
+C0244,Client_0244 Ltd,Singapore,Mainland China,Manufacturing,1,4,Yes,No,Investment product access,259363,31,0.29,No,No,No,Yes,Yes,Yes,68.73,26.0,25.0,56,43.0,0,0,25.95,Low,Standard onboarding
+C0245,Client_0245 Ltd,United Kingdom,Southeast Asia,Trading,11,4,Yes,No,Corporate account,152602,37,0.21,No,No,No,Yes,Yes,No,100.0,30.0,45.0,56,47.25,0,30,33.6,Low,Standard onboarding
+C0246,Client_0246 Ltd,Cayman Islands,Southeast Asia,Trading,9,2,Yes,Yes,FX service,88074,30,0.13,No,No,Yes,Yes,Yes,Yes,57.21,77.0,45.0,28,30.69,60,0,44.49,Medium,Compliance review
+C0247,Client_0247 Ltd,United Kingdom,Hong Kong,FinTech,9,2,Yes,Yes,Corporate account,68419,29,0.66,No,No,No,Yes,Yes,No,44.19,44.0,55.0,28,41.34,0,30,32.52,Low,Standard onboarding
+C0248,Client_0248 Ltd,Singapore,Southeast Asia,Trading,6,1,Yes,No,FX service,231310,26,0.27,No,No,Yes,Yes,No,Yes,13.45,30.0,45.0,14,31.44,60,35,36.64,Low,Standard onboarding
+C0249,Client_0249 Ltd,Hong Kong,Middle East,Crypto-related,28,3,Yes,No,FX service,152423,30,0.41,No,No,No,No,No,Yes,27.98,40.0,85.0,42,37.85,0,80,42.62,Medium,Compliance review
+C0250,Client_0250 Ltd,Singapore,Offshore Financial Centre,Online Gaming,12,2,Yes,No,Trade finance,122320,27,0.24,No,No,Yes,Yes,Yes,Yes,37.3,40.0,80.0,28,35.46,60,0,43.29,Medium,Compliance review
+C0251,Client_0251 Ltd,United Kingdom,Hong Kong,Manufacturing,13,1,Yes,No,FX service,1140628,34,0.49,No,No,No,Yes,Yes,No,30.24,24.0,25.0,14,47.8,0,30,23.21,Low,Standard onboarding
+C0252,Client_0252 Ltd,Cayman Islands,Hong Kong,Manufacturing,12,3,Yes,No,Cross-border payment,223613,30,0.29,No,No,No,Yes,Yes,No,41.65,51.0,25.0,42,37.58,0,30,30.77,Low,Standard onboarding
+C0253,Client_0253 Ltd,Singapore,Hong Kong,Manufacturing,30,5,Yes,No,Virtual account,864618,24,0.55,No,No,No,Yes,Yes,No,81.12,24.0,25.0,70,59.47,0,30,33.94,Low,Standard onboarding
+C0254,Client_0254 Ltd,Hong Kong,Southeast Asia,FinTech,11,3,Yes,No,Virtual account,142450,23,0.36,No,Yes,No,No,Yes,Yes,69.44,36.0,55.0,42,44.89,100,45,55.23,EDD Required,Escalate to compliance team
+C0255,Client_0255 Ltd,Hong Kong,Europe,Manufacturing,11,1,Yes,No,Trade finance,310139,23,0.06,No,No,No,Yes,Yes,Yes,38.51,28.0,25.0,14,31.2,0,0,17.69,Low,Standard onboarding
+C0256,Client_0256 Ltd,United Arab Emirates,Mainland China,Crypto-related,10,1,Yes,No,FX service,229699,33,0.18,Yes,No,No,Yes,Yes,Yes,15.42,41.0,85.0,14,29.58,50,0,38.97,Low,Standard onboarding
+C0257,Client_0257 Ltd,British Virgin Islands,Hong Kong,Professional Services,10,4,Yes,No,Cross-border payment,44461,24,0.33,No,No,Yes,Yes,Yes,No,71.42,54.0,35.0,56,38.53,60,30,47.16,Medium,Compliance review
+C0258,Client_0258 Ltd,Mainland China,Offshore Financial Centre,Professional Services,3,4,Yes,No,Investment product access,1012910,19,0.3,No,No,No,Yes,Yes,Yes,40.92,49.0,35.0,56,45.18,0,0,32.49,Low,Standard onboarding
+C0259,Client_0259 Ltd,Mainland China,Mainland China,Import/Export,19,2,Yes,No,Virtual account,212107,27,0.52,No,No,No,Yes,No,Yes,4.02,35.0,50.0,28,35.8,0,35,29.36,Low,Standard onboarding
+C0260,Client_0260 Ltd,United Kingdom,Southeast Asia,Charity/Non-profit,1,2,Yes,No,Investment product access,512173,29,0.5,No,No,No,Yes,Yes,Yes,57.67,30.0,65.0,28,53.53,0,0,30.66,Low,Standard onboarding
+C0261,Client_0261 Ltd,Mainland China,Europe,Manufacturing,7,2,No,No,Trade finance,114459,27,0.36,No,No,No,Yes,Yes,Yes,64.57,31.0,25.0,73,43.91,0,0,29.68,High,Enhanced due diligence
+C0262,Client_0262 Ltd,British Virgin Islands,Mainland China,Import/Export,7,2,Yes,No,Cross-border payment,205902,25,0.23,No,No,No,Yes,Yes,Yes,0.0,56.0,50.0,28,27.75,0,0,28.45,Low,Standard onboarding
+C0263,Client_0263 Ltd,Hong Kong,Mainland China,Trading,9,1,No,No,Cross-border payment,102043,31,0.1,No,No,Yes,No,Yes,Yes,23.86,32.0,45.0,59,29.27,60,45,44.35,High,Enhanced due diligence
+C0264,Client_0264 Ltd,Mainland China,Mainland China,Online Gaming,23,1,No,Yes,Cross-border payment,835678,31,0.18,No,No,No,Yes,Yes,Yes,39.57,55.0,80.0,59,41.91,0,0,40.23,High,Enhanced due diligence
+C0265,Client_0265 Ltd,High-Risk Jurisdiction A,Offshore Financial Centre,FinTech,18,1,No,Yes,Cross-border payment,331509,26,0.21,No,No,No,No,Yes,Yes,58.16,100.0,55.0,59,38.88,0,45,49.38,EDD Required,Escalate to compliance team
+C0266,Client_0266 Ltd,Mainland China,Mainland China,Professional Services,30,3,Yes,No,Cross-border payment,350478,29,0.25,No,No,Yes,Yes,Yes,Yes,30.65,35.0,35.0,42,34.38,60,0,37.43,Low,Standard onboarding
+C0267,Client_0267 Ltd,Hong Kong,Mainland China,Manufacturing,11,1,Yes,No,Investment product access,944286,26,0.28,No,No,Yes,Yes,Yes,Yes,23.69,32.0,25.0,14,41.24,60,0,32.5,Low,Standard onboarding
+C0268,Client_0268 Ltd,Mainland China,Mainland China,Charity/Non-profit,28,1,Yes,No,Cross-border payment,771692,23,0.15,No,No,No,No,Yes,Yes,58.0,35.0,65.0,14,44.85,0,45,32.32,Low,Standard onboarding
+C0269,Client_0269 Ltd,Mainland China,Mainland China,Import/Export,2,2,Yes,Yes,Cross-border payment,521958,24,0.34,No,No,No,Yes,Yes,Yes,31.7,55.0,50.0,28,44.34,0,0,31.57,Low,Standard onboarding
+C0270,Client_0270 Ltd,Mainland China,Europe,Import/Export,16,1,Yes,No,Virtual account,58587,25,0.09,No,No,No,Yes,No,Yes,53.93,31.0,50.0,14,29.04,0,35,25.11,Low,Standard onboarding
+C0271,Client_0271 Ltd,Mainland China,Hong Kong,Charity/Non-profit,24,1,Yes,No,FX service,121094,32,0.15,No,No,No,Yes,Yes,Yes,17.55,33.0,65.0,14,29.26,0,0,24.3,Low,Standard onboarding
+C0272,Client_0272 Ltd,Mainland China,Southeast Asia,Import/Export,16,2,Yes,No,Corporate account,88975,21,0.28,No,No,No,Yes,Yes,Yes,12.25,39.0,50.0,28,25.45,0,0,24.59,Low,Standard onboarding
+C0273,Client_0273 Ltd,Mainland China,Southeast Asia,Import/Export,28,2,Yes,No,FX service,502592,26,0.16,No,No,No,Yes,Yes,No,58.62,39.0,50.0,28,45.22,0,30,31.54,Low,Standard onboarding
+C0274,Client_0274 Ltd,United Kingdom,Offshore Financial Centre,FinTech,10,2,Yes,No,Virtual account,287982,33,0.1,No,No,No,Yes,Yes,Yes,47.56,40.0,55.0,28,34.01,0,0,27.25,Low,Standard onboarding
+C0275,Client_0275 Ltd,United Arab Emirates,Mainland China,Manufacturing,1,4,Yes,No,FX service,60445,38,0.64,No,No,Yes,Yes,Yes,Yes,62.29,41.0,25.0,56,44.46,60,0,41.24,Medium,Compliance review
+C0276,Client_0276 Ltd,Hong Kong,Offshore Financial Centre,Trading,24,1,Yes,No,FX service,201039,38,0.38,No,No,No,Yes,Yes,Yes,30.28,46.0,45.0,14,37.56,0,0,25.56,Low,Standard onboarding
+C0277,Client_0277 Ltd,Hong Kong,Europe,Manufacturing,3,4,Yes,No,Corporate account,54496,26,0.21,No,No,No,Yes,Yes,Yes,24.51,28.0,25.0,56,26.15,0,0,22.98,Low,Standard onboarding
+C0278,Client_0278 Ltd,Singapore,Mainland China,Manufacturing,23,4,No,No,Trade finance,230232,30,0.45,No,No,No,Yes,Yes,Yes,71.94,26.0,25.0,100,47.64,0,0,33.48,High,Enhanced due diligence
+C0279,Client_0279 Ltd,Cayman Islands,Middle East,Crypto-related,23,3,Yes,No,Trade finance,46380,32,0.46,No,No,No,No,Yes,No,8.49,61.0,85.0,42,29.2,0,75,44.59,Medium,Compliance review
+C0280,Client_0280 Ltd,Cayman Islands,Offshore Financial Centre,FinTech,26,2,Yes,No,Trade finance,412020,34,0.32,Yes,No,No,Yes,Yes,Yes,69.53,67.0,55.0,28,43.91,50,0,44.63,Medium,Compliance review
+C0281,Client_0281 Ltd,Mainland China,Hong Kong,Trading,15,2,Yes,No,Cross-border payment,354322,39,0.54,No,No,No,No,Yes,No,71.05,33.0,45.0,28,49.71,0,75,34.99,Low,Standard onboarding
+C0282,Client_0282 Ltd,Mainland China,Offshore Financial Centre,Import/Export,27,2,Yes,No,Corporate account,1636301,21,0.16,No,No,No,Yes,Yes,Yes,60.92,49.0,50.0,28,51.68,0,0,31.84,Low,Standard onboarding
+C0283,Client_0283 Ltd,Hong Kong,Southeast Asia,Import/Export,6,3,Yes,No,Trade finance,566863,41,0.29,No,No,No,Yes,Yes,Yes,26.87,36.0,50.0,42,48.37,0,0,30.67,Low,Standard onboarding
+C0284,Client_0284 Ltd,Hong Kong,Europe,FinTech,14,1,Yes,No,Cross-border payment,159068,34,0.51,No,No,No,Yes,Yes,Yes,24.04,28.0,55.0,14,39.56,0,0,23.86,Low,Standard onboarding
+C0285,Client_0285 Ltd,United Kingdom,High-Risk Region,Online Gaming,4,5,No,Yes,Cross-border payment,550218,29,0.22,No,No,Yes,No,Yes,Yes,37.38,68.0,80.0,100,42.48,60,45,65.6,EDD Required,Escalate to compliance team
+C0286,Client_0286 Ltd,Singapore,Hong Kong,Online Gaming,24,2,Yes,No,Virtual account,60014,32,0.62,No,No,No,Yes,Yes,Yes,13.51,24.0,80.0,28,34.2,0,0,27.84,Low,Standard onboarding
+C0287,Client_0287 Ltd,Mainland China,Middle East,Import/Export,22,3,Yes,No,Trade finance,92737,38,0.24,No,No,No,No,Yes,Yes,20.84,43.0,50.0,42,26.17,0,45,32.13,Low,Standard onboarding
+C0288,Client_0288 Ltd,Hong Kong,Hong Kong,Trading,25,2,Yes,No,Corporate account,338792,22,0.26,No,No,No,Yes,Yes,Yes,56.18,30.0,45.0,28,39.74,0,0,24.9,Low,Standard onboarding
+C0289,Client_0289 Ltd,Singapore,Middle East,Import/Export,23,1,Yes,No,Virtual account,28050,23,0.21,No,No,No,Yes,Yes,Yes,56.29,34.0,50.0,14,32.51,0,0,22.9,Low,Standard onboarding
+C0290,Client_0290 Ltd,Mainland China,Europe,FinTech,10,2,Yes,No,Cross-border payment,233945,31,0.25,No,No,No,Yes,Yes,Yes,18.91,31.0,55.0,28,32.03,0,0,25.06,Low,Standard onboarding
+C0291,Client_0291 Ltd,British Virgin Islands,Mainland China,Import/Export,3,2,Yes,No,Corporate account,87530,20,0.14,No,Yes,No,No,Yes,Yes,56.87,56.0,50.0,28,30.87,100,45,53.57,EDD Required,Escalate to compliance team
+C0292,Client_0292 Ltd,Mainland China,Hong Kong,Real Estate,28,2,Yes,No,Trade finance,268688,33,0.39,No,No,No,Yes,Yes,Yes,51.99,33.0,60.0,28,42.15,0,0,28.23,Low,Standard onboarding
+C0293,Client_0293 Ltd,High-Risk Jurisdiction A,Hong Kong,FinTech,15,1,Yes,Yes,Cross-border payment,82641,28,0.45,No,No,No,No,No,Yes,75.22,86.0,55.0,14,42.29,0,80,44.01,EDD Required,Escalate to compliance team
+C0294,Client_0294 Ltd,Mainland China,Mainland China,Trading,3,1,Yes,No,Corporate account,371108,30,0.23,No,No,No,Yes,Yes,Yes,54.52,35.0,45.0,14,38.65,0,0,23.58,Low,Standard onboarding
+C0295,Client_0295 Ltd,British Virgin Islands,Mainland China,Trading,28,2,Yes,No,Virtual account,247540,39,0.65,No,No,No,No,No,Yes,65.29,56.0,45.0,28,51.31,0,80,40.41,Medium,Compliance review
+C0296,Client_0296 Ltd,Cayman Islands,Hong Kong,Trading,30,2,Yes,No,Trade finance,984969,31,0.41,No,No,No,Yes,Yes,Yes,52.5,51.0,45.0,28,50.25,0,0,31.2,Low,Standard onboarding
+C0297,Client_0297 Ltd,High-Risk Jurisdiction B,Mainland China,Manufacturing,14,5,Yes,Yes,FX service,244442,23,0.05,No,No,No,Yes,Yes,Yes,63.56,91.0,25.0,70,35.96,0,0,39.64,Low,Standard onboarding
+C0298,Client_0298 Ltd,British Virgin Islands,Mainland China,Manufacturing,24,1,No,No,Trade finance,112573,10,0.29,No,No,No,Yes,No,Yes,13.68,56.0,25.0,59,31.99,0,35,33.7,High,Enhanced due diligence
+C0299,Client_0299 Ltd,British Virgin Islands,Europe,Real Estate,2,1,Yes,No,FX service,189684,26,0.63,No,Yes,Yes,No,Yes,No,39.32,52.0,60.0,14,45.61,100,75,58.12,EDD Required,Escalate to compliance team
+C0300,Client_0300 Ltd,United Kingdom,Europe,Import/Export,3,1,Yes,No,FX service,63308,35,0.19,No,No,No,Yes,Yes,Yes,41.14,22.0,50.0,14,28.98,0,0,19.8,Low,Standard onboarding
+C0301,Client_0301 Ltd,British Virgin Islands,Europe,Trading,9,2,Yes,No,FX service,364447,27,0.07,No,No,No,Yes,Yes,Yes,36.64,52.0,45.0,28,31.08,0,0,27.57,Low,Standard onboarding
+C0302,Client_0302 Ltd,Mainland China,Hong Kong,FinTech,20,2,Yes,No,FX service,437946,25,0.6,No,No,No,Yes,Yes,Yes,51.77,33.0,55.0,28,47.35,0,0,28.52,Low,Standard onboarding
+C0303,Client_0303 Ltd,Singapore,Offshore Financial Centre,Professional Services,5,2,Yes,No,Cross-border payment,2868202,24,0.32,No,No,No,Yes,Yes,Yes,55.96,40.0,35.0,28,54.69,0,0,28.39,Low,Standard onboarding
+C0304,Client_0304 Ltd,Singapore,Southeast Asia,Trading,2,5,No,No,Corporate account,130374,35,0.37,No,No,Yes,Yes,No,Yes,50.63,30.0,45.0,100,41.38,60,35,51.53,High,Enhanced due diligence
+C0305,Client_0305 Ltd,Cayman Islands,Mainland China,Professional Services,21,1,Yes,No,Corporate account,185759,42,0.09,No,No,Yes,Yes,Yes,Yes,38.11,53.0,35.0,14,38.12,60,0,37.57,Low,Standard onboarding
+C0306,Client_0306 Ltd,Singapore,Mainland China,Online Gaming,24,3,Yes,No,Corporate account,136522,22,0.4,No,No,No,Yes,Yes,Yes,25.81,26.0,80.0,42,37.16,0,0,30.93,Low,Standard onboarding
+C0307,Client_0307 Ltd,Hong Kong,Europe,FinTech,23,1,Yes,No,Cross-border payment,300173,20,0.23,No,No,No,Yes,Yes,No,66.14,28.0,55.0,14,40.98,0,30,27.15,Low,Standard onboarding
+C0308,Client_0308 Ltd,United Kingdom,Mainland China,Real Estate,24,1,No,No,Trade finance,355646,35,0.28,No,No,No,Yes,Yes,Yes,49.69,26.0,60.0,59,38.94,0,0,30.84,High,Enhanced due diligence
+C0309,Client_0309 Ltd,Hong Kong,Southeast Asia,Manufacturing,25,2,Yes,No,Trade finance,230182,22,0.68,No,No,No,Yes,Yes,Yes,19.59,36.0,25.0,28,42.92,0,0,23.73,Low,Standard onboarding
+C0310,Client_0310 Ltd,Mainland China,High-Risk Region,Online Gaming,19,1,Yes,Yes,Cross-border payment,719510,33,0.23,No,No,No,No,Yes,Yes,37.74,77.0,80.0,14,42.8,0,45,42.56,EDD Required,Escalate to compliance team
+C0311,Client_0311 Ltd,Singapore,Mainland China,Import/Export,16,2,Yes,No,Cross-border payment,131009,20,0.38,No,No,No,Yes,Yes,Yes,3.65,26.0,50.0,28,32.23,0,0,23.35,Low,Standard onboarding
+C0312,Client_0312 Ltd,Singapore,Mainland China,Online Gaming,26,3,Yes,No,Trade finance,650941,27,0.38,No,No,Yes,Yes,Yes,No,42.78,26.0,80.0,42,47.56,60,30,48.01,Medium,Compliance review
+C0313,Client_0313 Ltd,Hong Kong,High-Risk Region,FinTech,11,3,No,Yes,Corporate account,416024,22,0.55,No,No,No,Yes,Yes,Yes,37.64,74.0,55.0,87,43.28,0,0,44.76,High,Enhanced due diligence
+C0314,Client_0314 Ltd,Hong Kong,Southeast Asia,Manufacturing,3,2,Yes,No,Cross-border payment,239898,21,0.14,Yes,No,Yes,Yes,Yes,Yes,29.36,36.0,25.0,28,31.37,100,0,41.42,EDD Required,Escalate to compliance team
+C0315,Client_0315 Ltd,Hong Kong,Mainland China,Manufacturing,23,2,No,Yes,Virtual account,177205,27,0.27,No,No,No,Yes,Yes,No,76.86,52.0,25.0,73,44.12,0,30,36.92,High,Enhanced due diligence
+C0316,Client_0316 Ltd,Hong Kong,Offshore Financial Centre,Real Estate,9,2,Yes,No,FX service,2748780,27,0.07,No,No,Yes,Yes,Yes,Yes,16.56,46.0,60.0,28,40.56,60,0,42.51,Medium,Compliance review
+C0317,Client_0317 Ltd,Hong Kong,Offshore Financial Centre,FinTech,30,1,Yes,No,Corporate account,107258,25,0.26,No,No,No,Yes,Yes,Yes,57.54,46.0,55.0,14,40.01,0,0,27.55,Low,Standard onboarding
+C0318,Client_0318 Ltd,United Arab Emirates,Southeast Asia,Manufacturing,13,1,Yes,No,FX service,327071,40,0.3,No,No,No,Yes,Yes,Yes,90.11,45.0,25.0,14,53.77,0,0,25.6,Low,Standard onboarding
+C0319,Client_0319 Ltd,Hong Kong,Europe,Real Estate,26,3,Yes,No,FX service,114666,25,0.36,No,No,No,No,No,Yes,65.7,28.0,60.0,42,44.14,0,80,37.73,Low,Standard onboarding
+C0320,Client_0320 Ltd,High-Risk Jurisdiction A,Hong Kong,Crypto-related,2,5,Yes,Yes,FX service,1447894,28,0.27,No,No,Yes,Yes,Yes,Yes,41.31,86.0,85.0,70,44.51,60,0,61.35,Medium,Compliance review
+C0321,Client_0321 Ltd,Cayman Islands,Mainland China,Import/Export,20,1,Yes,No,Investment product access,589380,34,0.3,No,No,No,Yes,Yes,Yes,17.05,53.0,50.0,14,40.41,0,0,28.28,Low,Standard onboarding
+C0322,Client_0322 Ltd,Singapore,Southeast Asia,Import/Export,14,2,Yes,No,FX service,123211,25,0.51,Yes,No,No,Yes,No,Yes,12.03,30.0,50.0,28,37.16,50,35,38.63,Low,Standard onboarding
+C0323,Client_0323 Ltd,Hong Kong,Hong Kong,Manufacturing,14,3,Yes,No,FX service,405386,26,0.21,No,No,No,Yes,Yes,No,32.95,30.0,25.0,42,33.84,0,30,25.82,Low,Standard onboarding
+C0324,Client_0324 Ltd,Singapore,Europe,Professional Services,8,3,Yes,No,FX service,314172,29,0.1,Yes,No,No,Yes,No,Yes,26.89,22.0,35.0,42,29.88,50,35,35.43,Low,Standard onboarding
+C0325,Client_0325 Ltd,British Virgin Islands,Middle East,Trading,30,2,Yes,Yes,Corporate account,144839,29,0.19,No,No,No,Yes,Yes,Yes,26.17,84.0,45.0,28,31.98,0,0,34.15,Low,Standard onboarding
+C0326,Client_0326 Ltd,United Kingdom,Mainland China,Crypto-related,12,2,Yes,No,Cross-border payment,518225,31,0.35,No,No,No,Yes,Yes,No,34.82,26.0,85.0,28,45.21,0,30,34.19,Low,Standard onboarding
+C0327,Client_0327 Ltd,British Virgin Islands,Southeast Asia,Trading,26,3,Yes,No,FX service,358364,24,0.19,No,No,No,Yes,Yes,Yes,39.75,60.0,45.0,42,34.7,0,0,31.99,Low,Standard onboarding
+C0328,Client_0328 Ltd,Singapore,Mainland China,FinTech,13,4,Yes,No,FX service,301251,26,0.32,No,No,No,Yes,Yes,Yes,52.67,26.0,55.0,56,40.53,0,0,29.96,Low,Standard onboarding
+C0329,Client_0329 Ltd,United Kingdom,Offshore Financial Centre,Trading,2,1,Yes,No,Investment product access,232834,25,0.25,No,No,No,Yes,Yes,Yes,14.77,40.0,45.0,14,31.2,0,0,23.09,Low,Standard onboarding
+C0330,Client_0330 Ltd,Hong Kong,Hong Kong,Manufacturing,27,4,Yes,No,FX service,373642,31,0.53,No,No,No,Yes,Yes,Yes,26.99,30.0,25.0,56,40.65,0,0,26.28,Low,Standard onboarding
+C0331,Client_0331 Ltd,United Arab Emirates,Europe,Professional Services,6,1,Yes,No,Trade finance,305403,38,0.31,No,No,Yes,Yes,No,Yes,38.49,37.0,35.0,14,37.45,60,35,37.74,Low,Standard onboarding
+C0332,Client_0332 Ltd,Mainland China,Southeast Asia,Import/Export,9,3,Yes,No,Investment product access,257582,20,0.42,No,No,No,Yes,Yes,Yes,37.7,39.0,50.0,42,40.04,0,0,29.61,Low,Standard onboarding
+C0333,Client_0333 Ltd,United Arab Emirates,Hong Kong,FinTech,26,1,Yes,No,Trade finance,127897,38,0.6,Yes,No,No,Yes,No,Yes,82.4,39.0,55.0,14,53.48,50,35,42.35,EDD Required,Escalate to compliance team
+C0334,Client_0334 Ltd,Cayman Islands,Europe,Charity/Non-profit,27,1,Yes,No,Cross-border payment,1320824,31,0.14,No,No,No,Yes,No,Yes,47.11,49.0,65.0,14,42.42,0,35,33.63,Low,Standard onboarding
+C0335,Client_0335 Ltd,Mainland China,Europe,Charity/Non-profit,28,1,No,No,Cross-border payment,84930,23,0.29,No,No,No,Yes,Yes,Yes,6.5,31.0,65.0,59,24.55,0,0,29.71,High,Enhanced due diligence
+C0336,Client_0336 Ltd,United Kingdom,Southeast Asia,Crypto-related,13,2,Yes,No,Cross-border payment,372367,21,0.34,Yes,No,No,Yes,Yes,Yes,51.2,30.0,85.0,28,40.74,50,0,41.1,Medium,Compliance review
+C0337,Client_0337 Ltd,Mainland China,Middle East,Manufacturing,23,1,Yes,No,Cross-border payment,176268,28,0.33,No,No,No,Yes,No,Yes,54.0,43.0,25.0,14,41.05,0,35,26.16,Low,Standard onboarding
+C0338,Client_0338 Ltd,United Arab Emirates,High-Risk Region,FinTech,10,1,Yes,Yes,Trade finance,1410630,25,0.34,No,No,Yes,Yes,Yes,Yes,39.25,83.0,55.0,14,45.85,60,0,48.12,Medium,Compliance review
+C0339,Client_0339 Ltd,Mainland China,Hong Kong,Crypto-related,23,2,Yes,Yes,Corporate account,98373,34,0.1,Yes,Yes,No,Yes,Yes,Yes,15.31,53.0,85.0,28,21.56,100,0,51.86,EDD Required,Escalate to compliance team
+C0340,Client_0340 Ltd,High-Risk Jurisdiction A,Southeast Asia,Trading,16,2,Yes,Yes,Corporate account,116394,31,0.21,No,No,No,Yes,Yes,Yes,80.68,92.0,45.0,28,43.39,0,0,38.03,Low,Standard onboarding
+C0341,Client_0341 Ltd,Mainland China,Mainland China,Manufacturing,2,3,Yes,Yes,Cross-border payment,92059,25,0.42,No,No,No,No,Yes,Yes,18.46,55.0,25.0,42,30.19,0,45,31.59,EDD Required,Escalate to compliance team
+C0342,Client_0342 Ltd,High-Risk Jurisdiction A,Middle East,Professional Services,13,4,No,Yes,FX service,335529,29,0.13,No,No,Yes,Yes,No,Yes,56.54,96.0,35.0,100,36.56,60,35,62.26,EDD Required,Escalate to compliance team
+C0343,Client_0343 Ltd,British Virgin Islands,Southeast Asia,Import/Export,15,3,Yes,No,Cross-border payment,61510,28,0.47,No,No,No,Yes,Yes,Yes,46.4,60.0,50.0,42,37.03,0,0,33.21,Low,Standard onboarding
+C0344,Client_0344 Ltd,United Kingdom,Hong Kong,FinTech,8,1,Yes,No,Investment product access,150463,27,0.44,No,No,No,Yes,Yes,No,55.22,24.0,55.0,14,44.04,0,30,26.96,Low,Standard onboarding
+C0345,Client_0345 Ltd,British Virgin Islands,Mainland China,Charity/Non-profit,12,1,Yes,No,Cross-border payment,28216,29,0.24,No,No,No,Yes,No,Yes,79.55,56.0,65.0,14,37.91,0,35,34.13,EDD Required,Escalate to compliance team
+C0346,Client_0346 Ltd,British Virgin Islands,Offshore Financial Centre,FinTech,16,4,Yes,No,FX service,308791,29,0.32,No,No,No,Yes,Yes,Yes,54.36,70.0,55.0,56,40.87,0,0,38.82,Low,Standard onboarding
+C0347,Client_0347 Ltd,High-Risk Jurisdiction A,Hong Kong,Import/Export,2,1,Yes,Yes,Trade finance,147235,37,0.27,No,No,No,Yes,Yes,Yes,29.71,86.0,50.0,14,34.69,0,0,33.74,Low,Standard onboarding
+C0348,Client_0348 Ltd,Hong Kong,Europe,Trading,5,2,Yes,No,FX service,54827,29,0.34,No,No,No,No,Yes,Yes,66.33,28.0,45.0,28,37.77,0,45,28.6,Low,Standard onboarding
+C0349,Client_0349 Ltd,United Kingdom,Mainland China,Import/Export,24,4,Yes,No,Trade finance,718995,28,0.13,No,No,No,Yes,Yes,No,28.12,26.0,50.0,56,38.37,0,30,31.77,Low,Standard onboarding
+C0350,Client_0350 Ltd,Mainland China,High-Risk Region,Manufacturing,11,5,Yes,Yes,Corporate account,65666,29,0.35,No,No,No,No,Yes,Yes,45.6,77.0,25.0,70,33.87,0,45,40.92,EDD Required,Escalate to compliance team
+C0351,Client_0351 Ltd,United Kingdom,Mainland China,Professional Services,19,2,Yes,No,Cross-border payment,538716,17,0.49,No,No,No,Yes,Yes,Yes,13.55,26.0,35.0,28,44.46,0,0,23.54,Low,Standard onboarding
+C0352,Client_0352 Ltd,Mainland China,Mainland China,Professional Services,17,3,Yes,No,Virtual account,120446,27,0.34,No,No,No,Yes,Yes,Yes,19.27,35.0,35.0,42,34.35,0,0,25.42,Low,Standard onboarding
+C0353,Client_0353 Ltd,United Kingdom,Offshore Financial Centre,Trading,17,2,Yes,No,FX service,1204496,24,0.28,No,No,No,Yes,Yes,Yes,43.13,40.0,45.0,28,45.13,0,0,27.98,Low,Standard onboarding
+C0354,Client_0354 Ltd,United Kingdom,Offshore Financial Centre,Trading,13,3,Yes,No,Corporate account,513780,30,0.33,No,No,No,Yes,Yes,Yes,50.1,40.0,45.0,42,47.77,0,0,30.6,Low,Standard onboarding
+C0355,Client_0355 Ltd,Singapore,Mainland China,Crypto-related,15,1,No,No,Virtual account,88606,27,0.31,No,No,No,Yes,Yes,Yes,4.55,26.0,85.0,59,24.66,0,0,31.73,High,Enhanced due diligence
+C0356,Client_0356 Ltd,Singapore,Southeast Asia,Manufacturing,25,1,Yes,Yes,Investment product access,97044,30,0.56,No,No,No,Yes,Yes,Yes,52.94,50.0,25.0,14,40.59,0,0,23.97,Low,Standard onboarding
+C0357,Client_0357 Ltd,United Arab Emirates,Europe,Import/Export,29,2,Yes,No,Cross-border payment,444865,27,0.31,No,No,No,Yes,Yes,Yes,23.97,37.0,50.0,28,34.54,0,0,26.01,Low,Standard onboarding
+C0358,Client_0358 Ltd,British Virgin Islands,Offshore Financial Centre,Import/Export,8,1,Yes,No,Trade finance,186768,30,0.32,No,No,No,Yes,No,Yes,70.15,70.0,50.0,14,44.03,0,35,35.91,EDD Required,Escalate to compliance team
+C0359,Client_0359 Ltd,Singapore,Hong Kong,Real Estate,21,3,Yes,No,Trade finance,204978,32,0.47,No,No,No,Yes,No,Yes,34.26,24.0,60.0,42,40.6,0,35,31.72,Low,Standard onboarding
+C0360,Client_0360 Ltd,United Kingdom,Southeast Asia,Manufacturing,30,2,Yes,No,Trade finance,866519,17,0.18,No,No,Yes,Yes,Yes,Yes,17.28,30.0,25.0,28,37.46,60,0,33.44,Low,Standard onboarding
+C0361,Client_0361 Ltd,High-Risk Jurisdiction A,Middle East,Real Estate,1,4,Yes,Yes,FX service,114842,27,0.24,No,No,No,Yes,Yes,Yes,43.67,96.0,60.0,56,36.73,0,0,43.95,Medium,Compliance review
+C0362,Client_0362 Ltd,Mainland China,Europe,Trading,24,3,Yes,No,Investment product access,266011,27,0.25,No,No,No,Yes,Yes,Yes,21.84,31.0,45.0,42,32.62,0,0,25.77,Low,Standard onboarding
+C0363,Client_0363 Ltd,Mainland China,Middle East,FinTech,15,2,Yes,No,Investment product access,630727,20,0.6,No,No,No,Yes,Yes,Yes,69.92,43.0,55.0,28,58.48,0,0,32.75,Low,Standard onboarding
+C0364,Client_0364 Ltd,Mainland China,Southeast Asia,Manufacturing,30,3,Yes,No,FX service,545314,24,0.35,No,No,No,Yes,No,No,42.01,39.0,25.0,42,46.65,0,65,33.68,Low,Standard onboarding
+C0365,Client_0365 Ltd,United Kingdom,Mainland China,Import/Export,18,1,Yes,No,FX service,206982,26,0.26,No,No,No,No,No,Yes,38.66,26.0,50.0,14,36.23,0,80,30.05,Low,Standard onboarding
+C0366,Client_0366 Ltd,Singapore,Offshore Financial Centre,Import/Export,26,2,Yes,No,Virtual account,181878,33,0.23,No,No,No,Yes,Yes,Yes,55.02,40.0,50.0,28,38.75,0,0,27.45,Low,Standard onboarding
+C0367,Client_0367 Ltd,British Virgin Islands,Offshore Financial Centre,Trading,5,1,Yes,No,Investment product access,42667,30,0.23,No,No,No,Yes,Yes,Yes,19.89,70.0,45.0,14,25.73,0,0,28.0,Low,Standard onboarding
+C0368,Client_0368 Ltd,United Arab Emirates,Middle East,Manufacturing,5,4,No,No,Cross-border payment,84436,29,0.15,No,No,Yes,Yes,No,Yes,13.64,49.0,25.0,100,22.48,60,35,48.55,High,Enhanced due diligence
+C0369,Client_0369 Ltd,Hong Kong,Mainland China,Manufacturing,28,3,Yes,No,FX service,333821,27,0.34,No,No,No,Yes,Yes,No,50.98,32.0,25.0,42,40.7,0,30,27.59,Low,Standard onboarding
+C0370,Client_0370 Ltd,Cayman Islands,Mainland China,Trading,16,4,Yes,No,Virtual account,211529,35,0.32,No,No,No,Yes,Yes,Yes,17.81,53.0,45.0,56,33.56,0,0,32.46,Low,Standard onboarding
+C0371,Client_0371 Ltd,United Arab Emirates,Middle East,Manufacturing,17,4,Yes,No,Trade finance,261693,29,0.1,No,No,No,Yes,Yes,Yes,17.8,49.0,25.0,56,28.06,0,0,27.56,Low,Standard onboarding
+C0372,Client_0372 Ltd,Hong Kong,Mainland China,Online Gaming,6,5,Yes,No,Trade finance,686426,24,0.59,Yes,No,No,Yes,Yes,Yes,60.41,32.0,80.0,70,56.33,50,0,50.17,Medium,Compliance review
+C0373,Client_0373 Ltd,Hong Kong,High-Risk Region,Import/Export,7,1,Yes,Yes,Investment product access,74063,21,0.25,No,No,Yes,Yes,Yes,Yes,53.55,74.0,50.0,14,32.96,60,0,42.99,Medium,Compliance review
+C0374,Client_0374 Ltd,Hong Kong,Hong Kong,Professional Services,25,4,Yes,No,Investment product access,191725,27,0.45,No,No,Yes,Yes,Yes,Yes,14.42,30.0,35.0,56,36.13,60,0,38.88,Low,Standard onboarding
+C0375,Client_0375 Ltd,Mainland China,Europe,Charity/Non-profit,10,2,Yes,No,Virtual account,293230,28,0.25,No,No,No,Yes,Yes,Yes,28.38,31.0,65.0,28,33.93,0,0,26.94,Low,Standard onboarding
+C0376,Client_0376 Ltd,Mainland China,Offshore Financial Centre,Manufacturing,18,2,Yes,No,Corporate account,120071,23,0.42,No,No,No,Yes,Yes,Yes,22.12,49.0,25.0,28,36.92,0,0,25.13,Low,Standard onboarding
+C0377,Client_0377 Ltd,High-Risk Jurisdiction A,Hong Kong,Real Estate,10,2,Yes,Yes,Trade finance,1016095,24,0.07,No,No,Yes,Yes,No,Yes,81.08,86.0,60.0,28,47.47,60,35,55.39,EDD Required,Escalate to compliance team
+C0378,Client_0378 Ltd,Singapore,Hong Kong,Crypto-related,8,1,Yes,No,Trade finance,602346,30,0.43,No,No,No,Yes,No,Yes,61.93,24.0,85.0,14,52.64,0,35,33.68,Low,Standard onboarding
+C0379,Client_0379 Ltd,Hong Kong,Europe,FinTech,5,1,Yes,No,FX service,324530,30,0.46,No,No,No,Yes,Yes,No,32.74,28.0,55.0,14,40.05,0,30,26.96,Low,Standard onboarding
+C0380,Client_0380 Ltd,United Arab Emirates,Southeast Asia,Import/Export,28,1,Yes,No,FX service,1460416,26,0.2,No,No,Yes,Yes,Yes,Yes,54.68,45.0,50.0,14,45.44,60,0,39.69,Low,Standard onboarding
+C0381,Client_0381 Ltd,United Kingdom,Hong Kong,Import/Export,29,1,Yes,No,FX service,54236,28,0.15,No,No,No,Yes,No,Yes,12.16,24.0,50.0,14,22.18,0,35,22.34,Low,Standard onboarding
+C0382,Client_0382 Ltd,High-Risk Jurisdiction A,Europe,Manufacturing,4,2,No,Yes,FX service,240933,22,0.28,No,No,No,Yes,Yes,Yes,27.2,84.0,25.0,73,34.44,0,0,38.39,High,Enhanced due diligence
+C0383,Client_0383 Ltd,British Virgin Islands,Offshore Financial Centre,FinTech,11,4,Yes,No,Trade finance,350227,32,0.35,No,No,No,Yes,Yes,No,44.31,70.0,55.0,56,39.61,0,30,41.57,Medium,Compliance review
+C0384,Client_0384 Ltd,Singapore,Southeast Asia,Charity/Non-profit,17,2,Yes,No,Corporate account,97289,35,0.24,No,No,No,Yes,Yes,Yes,51.95,30.0,65.0,28,32.39,0,0,26.43,Low,Standard onboarding
+C0385,Client_0385 Ltd,Hong Kong,Mainland China,Charity/Non-profit,12,2,Yes,No,Trade finance,327982,22,0.07,No,No,No,No,Yes,Yes,39.86,32.0,65.0,28,31.72,0,45,31.19,Low,Standard onboarding
+C0386,Client_0386 Ltd,High-Risk Jurisdiction B,Hong Kong,Manufacturing,22,2,Yes,Yes,Trade finance,80291,27,0.22,No,No,No,Yes,No,Yes,47.46,89.0,25.0,28,30.99,0,35,35.45,Low,Standard onboarding
+C0387,Client_0387 Ltd,United Arab Emirates,Hong Kong,Real Estate,8,2,Yes,No,Cross-border payment,484347,18,0.26,Yes,No,No,No,Yes,Yes,43.72,39.0,60.0,28,37.24,50,45,42.95,Medium,Compliance review
+C0388,Client_0388 Ltd,High-Risk Jurisdiction A,Mainland China,Trading,2,1,Yes,Yes,Cross-border payment,699300,29,0.31,No,No,No,No,Yes,Yes,38.4,88.0,45.0,14,44.93,0,45,39.94,EDD Required,Escalate to compliance team
+C0389,Client_0389 Ltd,Mainland China,Mainland China,Crypto-related,11,3,Yes,No,Virtual account,318805,28,0.37,No,No,No,Yes,No,No,35.48,35.0,85.0,42,38.35,0,65,40.22,Medium,Compliance review
+C0390,Client_0390 Ltd,Cayman Islands,Europe,Manufacturing,18,1,Yes,No,Trade finance,38071,32,0.46,No,No,No,Yes,Yes,Yes,32.62,49.0,25.0,14,34.02,0,0,22.45,Low,Standard onboarding
+C0391,Client_0391 Ltd,United Kingdom,Hong Kong,Online Gaming,6,3,Yes,No,Cross-border payment,92338,21,0.68,No,No,No,Yes,No,Yes,47.1,24.0,80.0,42,42.42,0,35,35.08,Low,Standard onboarding
+C0392,Client_0392 Ltd,Mainland China,High-Risk Region,Professional Services,25,3,Yes,Yes,Corporate account,427073,34,0.33,Yes,No,No,No,Yes,Yes,51.04,77.0,35.0,42,40.46,50,45,49.54,EDD Required,Escalate to compliance team
+C0393,Client_0393 Ltd,United Kingdom,Hong Kong,Manufacturing,1,2,Yes,Yes,FX service,248004,34,0.48,No,No,No,Yes,Yes,Yes,46.36,44.0,25.0,28,43.27,0,0,25.4,Low,Standard onboarding
+C0394,Client_0394 Ltd,United Arab Emirates,Mainland China,Manufacturing,3,4,Yes,No,Cross-border payment,20000,18,0.17,No,No,No,Yes,No,Yes,16.07,41.0,25.0,56,23.46,0,35,28.54,Low,Standard onboarding
+C0395,Client_0395 Ltd,Mainland China,Middle East,Professional Services,16,1,Yes,No,Trade finance,841407,28,0.13,No,No,Yes,Yes,No,Yes,20.02,43.0,35.0,14,36.75,60,35,38.8,Low,Standard onboarding
+C0396,Client_0396 Ltd,Singapore,Offshore Financial Centre,Manufacturing,16,4,Yes,No,Cross-border payment,278356,36,0.56,Yes,No,No,No,No,Yes,50.78,40.0,25.0,56,46.16,50,80,47.38,Medium,Compliance review
+C0397,Client_0397 Ltd,British Virgin Islands,Hong Kong,FinTech,9,3,Yes,Yes,Corporate account,107037,17,0.17,No,No,No,Yes,No,Yes,74.38,74.0,55.0,42,41.13,0,35,41.08,EDD Required,Escalate to compliance team
+C0398,Client_0398 Ltd,Hong Kong,Mainland China,Online Gaming,8,3,Yes,No,Trade finance,656682,33,0.44,No,No,No,Yes,Yes,Yes,45.35,32.0,80.0,42,49.57,0,0,34.61,Low,Standard onboarding
+C0399,Client_0399 Ltd,Singapore,Mainland China,FinTech,3,3,Yes,No,Cross-border payment,123310,20,0.03,No,No,No,Yes,Yes,Yes,32.94,26.0,55.0,42,29.34,0,0,25.62,Low,Standard onboarding
+C0400,Client_0400 Ltd,Singapore,Southeast Asia,Import/Export,20,3,Yes,No,Cross-border payment,121972,20,0.56,No,No,Yes,Yes,Yes,Yes,46.94,30.0,50.0,42,45.39,60,0,40.88,Medium,Compliance review
+C0401,Client_0401 Ltd,Hong Kong,Southeast Asia,Import/Export,12,5,Yes,No,FX service,347442,32,0.09,No,No,No,No,No,No,16.99,36.0,50.0,70,27.65,0,100,40.73,Medium,Compliance review
+C0402,Client_0402 Ltd,Cayman Islands,Hong Kong,Manufacturing,4,2,Yes,No,Cross-border payment,1441275,30,0.51,No,No,No,Yes,Yes,Yes,70.8,51.0,25.0,28,56.41,0,0,29.43,Low,Standard onboarding
+C0403,Client_0403 Ltd,British Virgin Islands,Mainland China,Charity/Non-profit,12,3,Yes,No,Virtual account,1231308,36,0.3,No,No,No,Yes,Yes,Yes,46.11,56.0,65.0,42,46.22,0,0,36.49,Low,Standard onboarding
+C0404,Client_0404 Ltd,Mainland China,Southeast Asia,Trading,29,3,Yes,No,Cross-border payment,347914,24,0.45,No,No,No,Yes,No,Yes,27.27,39.0,45.0,42,38.7,0,35,32.09,Low,Standard onboarding
+C0405,Client_0405 Ltd,High-Risk Jurisdiction B,High-Risk Region,Manufacturing,8,2,Yes,Yes,FX service,385534,30,0.32,No,No,No,Yes,No,Yes,38.33,100.0,25.0,28,37.67,0,35,38.98,Low,Standard onboarding
+C0406,Client_0406 Ltd,Cayman Islands,Europe,Trading,27,4,Yes,Yes,Trade finance,535791,37,0.38,No,No,No,Yes,No,Yes,30.41,69.0,45.0,56,45.08,0,35,41.47,Medium,Compliance review
+C0407,Client_0407 Ltd,Hong Kong,Southeast Asia,Charity/Non-profit,8,2,Yes,No,Trade finance,69080,32,0.23,No,No,Yes,Yes,Yes,Yes,70.86,36.0,65.0,28,35.92,60,0,40.33,Medium,Compliance review
+C0408,Client_0408 Ltd,British Virgin Islands,Mainland China,Manufacturing,6,2,Yes,Yes,Cross-border payment,462383,31,0.43,Yes,No,No,Yes,Yes,No,37.55,76.0,25.0,28,40.26,50,30,44.2,Medium,Compliance review
+C0409,Client_0409 Ltd,Mainland China,Hong Kong,Crypto-related,8,1,Yes,No,Corporate account,116533,32,0.65,No,No,No,Yes,No,Yes,45.42,33.0,85.0,14,47.33,0,35,34.42,Low,Standard onboarding
+C0410,Client_0410 Ltd,High-Risk Jurisdiction B,Hong Kong,Real Estate,10,1,Yes,Yes,Virtual account,333860,19,0.45,No,No,No,No,Yes,Yes,54.62,89.0,60.0,14,44.17,0,45,42.23,EDD Required,Escalate to compliance team
+C0411,Client_0411 Ltd,United Kingdom,Middle East,Professional Services,4,3,Yes,No,Cross-border payment,193403,21,0.21,No,No,No,Yes,Yes,Yes,25.7,34.0,35.0,42,32.39,0,0,24.83,Low,Standard onboarding
+C0412,Client_0412 Ltd,United Kingdom,Offshore Financial Centre,Charity/Non-profit,18,2,No,No,Cross-border payment,400796,24,0.46,No,No,No,Yes,No,Yes,46.26,40.0,65.0,73,42.75,0,35,40.75,High,Enhanced due diligence
+C0413,Client_0413 Ltd,Mainland China,Offshore Financial Centre,Professional Services,11,2,Yes,No,Virtual account,273239,27,0.16,No,No,No,Yes,Yes,Yes,48.04,49.0,35.0,28,35.61,0,0,26.37,Low,Standard onboarding
+C0414,Client_0414 Ltd,Cayman Islands,High-Risk Region,Online Gaming,22,1,Yes,Yes,FX service,20000,26,0.16,No,No,Yes,Yes,Yes,No,7.81,95.0,80.0,14,21.56,60,30,52.41,Medium,Compliance review
+C0415,Client_0415 Ltd,Mainland China,High-Risk Region,Manufacturing,15,2,Yes,Yes,Cross-border payment,290364,26,0.29,No,No,Yes,No,Yes,Yes,47.56,77.0,25.0,28,38.76,60,45,47.6,EDD Required,Escalate to compliance team
+C0416,Client_0416 Ltd,Hong Kong,High-Risk Region,Professional Services,14,3,Yes,Yes,Cross-border payment,461461,24,0.28,No,No,No,Yes,Yes,Yes,40.99,74.0,35.0,42,37.2,0,0,33.79,Low,Standard onboarding
+C0417,Client_0417 Ltd,Mainland China,Mainland China,FinTech,15,4,Yes,Yes,Corporate account,379241,23,0.32,No,No,No,Yes,No,Yes,44.86,55.0,55.0,56,38.97,0,35,38.94,Low,Standard onboarding
+C0418,Client_0418 Ltd,British Virgin Islands,Mainland China,FinTech,5,1,Yes,No,Corporate account,219129,31,0.35,No,No,No,Yes,Yes,Yes,42.78,56.0,55.0,14,39.31,0,0,29.41,Low,Standard onboarding
+C0419,Client_0419 Ltd,Mainland China,Hong Kong,Crypto-related,22,2,Yes,No,FX service,1254392,32,0.5,No,No,No,Yes,Yes,Yes,47.7,33.0,85.0,28,51.54,0,0,33.86,Low,Standard onboarding
+C0420,Client_0420 Ltd,Cayman Islands,Southeast Asia,Charity/Non-profit,4,2,Yes,No,Investment product access,331497,27,0.32,No,No,No,Yes,Yes,Yes,71.42,57.0,65.0,28,44.28,0,0,34.21,Low,Standard onboarding
+C0421,Client_0421 Ltd,United Kingdom,Mainland China,Real Estate,22,2,Yes,No,FX service,376124,24,0.49,No,No,Yes,Yes,No,Yes,16.05,26.0,60.0,28,37.46,60,35,41.39,Medium,Compliance review
+C0422,Client_0422 Ltd,Mainland China,Offshore Financial Centre,Import/Export,30,2,Yes,No,Trade finance,690031,35,0.66,No,Yes,No,Yes,No,Yes,34.47,49.0,50.0,28,52.89,100,35,55.58,EDD Required,Escalate to compliance team
+C0423,Client_0423 Ltd,Mainland China,Europe,Import/Export,23,2,Yes,No,FX service,348918,33,0.5,Yes,No,No,No,Yes,Yes,56.67,31.0,50.0,28,45.83,50,45,41.57,Medium,Compliance review
+C0424,Client_0424 Ltd,Mainland China,Southeast Asia,Import/Export,14,2,Yes,No,Trade finance,98912,34,0.39,No,No,No,Yes,Yes,Yes,52.58,39.0,50.0,28,36.27,0,0,26.75,Low,Standard onboarding
+C0425,Client_0425 Ltd,United Kingdom,Mainland China,Trading,10,2,Yes,No,Cross-border payment,21198,21,0.31,Yes,No,Yes,Yes,Yes,Yes,52.11,26.0,45.0,28,34.17,100,0,42.98,EDD Required,Escalate to compliance team
+C0426,Client_0426 Ltd,British Virgin Islands,Hong Kong,Import/Export,27,2,Yes,No,Cross-border payment,150675,33,0.59,Yes,No,No,Yes,Yes,Yes,100.0,54.0,50.0,28,56.75,50,0,43.85,Medium,Compliance review
+C0427,Client_0427 Ltd,Hong Kong,Mainland China,Manufacturing,8,2,Yes,No,Trade finance,519668,28,0.31,No,No,No,Yes,Yes,No,55.51,32.0,25.0,28,48.35,0,30,27.02,Low,Standard onboarding
+C0428,Client_0428 Ltd,British Virgin Islands,Offshore Financial Centre,Manufacturing,15,3,Yes,No,Corporate account,170570,30,0.4,No,No,Yes,Yes,Yes,Yes,66.88,70.0,25.0,42,45.38,60,0,45.13,Medium,Compliance review
+C0429,Client_0429 Ltd,Mainland China,Southeast Asia,Professional Services,24,3,Yes,No,Cross-border payment,541002,27,0.5,No,No,Yes,No,Yes,No,35.24,39.0,35.0,42,49.05,60,75,48.66,Medium,Compliance review
+C0430,Client_0430 Ltd,British Virgin Islands,Europe,Import/Export,28,1,Yes,No,Trade finance,281737,32,0.25,No,No,No,No,Yes,Yes,20.16,52.0,50.0,14,32.28,0,45,30.96,Low,Standard onboarding
+C0431,Client_0431 Ltd,High-Risk Jurisdiction A,Hong Kong,Online Gaming,28,3,Yes,Yes,FX service,880342,28,0.09,No,No,Yes,Yes,Yes,Yes,35.09,86.0,80.0,42,38.77,60,0,55.25,Medium,Compliance review
+C0432,Client_0432 Ltd,British Virgin Islands,Hong Kong,FinTech,3,4,Yes,No,FX service,180734,31,0.33,No,No,No,Yes,Yes,Yes,57.66,54.0,55.0,56,41.78,0,0,35.81,Low,Standard onboarding
+C0433,Client_0433 Ltd,United Arab Emirates,Hong Kong,Manufacturing,27,1,Yes,No,Corporate account,387556,18,0.41,No,No,No,Yes,Yes,Yes,50.95,39.0,25.0,14,42.44,0,0,22.14,Low,Standard onboarding
+C0434,Client_0434 Ltd,British Virgin Islands,Middle East,Manufacturing,4,2,Yes,No,Virtual account,402675,28,0.31,No,No,No,Yes,Yes,Yes,50.87,64.0,25.0,28,39.92,0,0,28.73,Low,Standard onboarding
+C0435,Client_0435 Ltd,Mainland China,Middle East,Trading,18,1,Yes,No,Corporate account,1089906,31,0.73,No,No,No,Yes,Yes,Yes,37.28,43.0,45.0,14,55.21,0,0,28.49,Low,Standard onboarding
+C0436,Client_0436 Ltd,Mainland China,Mainland China,Charity/Non-profit,28,3,Yes,No,Cross-border payment,44062,28,0.35,No,No,No,Yes,Yes,No,33.78,35.0,65.0,42,31.51,0,30,32.35,Low,Standard onboarding
+C0437,Client_0437 Ltd,Mainland China,High-Risk Region,Trading,20,1,Yes,Yes,FX service,153521,25,0.48,No,No,No,Yes,No,No,38.04,77.0,45.0,14,41.61,0,65,39.07,Low,Standard onboarding
+C0438,Client_0438 Ltd,Singapore,Mainland China,Import/Export,29,3,No,No,FX service,567228,26,0.41,Yes,No,No,No,Yes,Yes,57.94,26.0,50.0,87,51.34,50,45,50.52,High,Enhanced due diligence
+C0439,Client_0439 Ltd,United Arab Emirates,Offshore Financial Centre,Online Gaming,11,1,Yes,Yes,Cross-border payment,1139268,31,0.1,No,No,No,Yes,No,Yes,60.5,75.0,80.0,14,44.1,0,35,41.42,Medium,Compliance review
+C0440,Client_0440 Ltd,United Kingdom,Mainland China,Charity/Non-profit,10,2,Yes,No,Cross-border payment,308683,32,0.1,No,No,No,Yes,Yes,Yes,19.86,26.0,65.0,28,28.47,0,0,24.84,Low,Standard onboarding
+C0441,Client_0441 Ltd,Cayman Islands,Hong Kong,Trading,10,4,Yes,Yes,Cross-border payment,181189,26,0.6,No,No,No,Yes,Yes,Yes,58.77,71.0,45.0,56,48.75,0,0,39.1,Low,Standard onboarding
+C0442,Client_0442 Ltd,Mainland China,Offshore Financial Centre,Manufacturing,11,2,Yes,No,Trade finance,517683,31,0.36,No,No,No,No,Yes,Yes,27.68,49.0,25.0,28,44.04,0,45,31.06,Low,Standard onboarding
+C0443,Client_0443 Ltd,United Arab Emirates,Mainland China,Manufacturing,21,4,Yes,No,Trade finance,578794,28,0.3,No,No,No,Yes,Yes,Yes,52.32,41.0,25.0,56,47.46,0,0,29.84,Low,Standard onboarding
+C0444,Client_0444 Ltd,Mainland China,Hong Kong,Manufacturing,14,5,No,No,Cross-border payment,169454,31,0.3,No,No,No,No,No,Yes,37.78,33.0,25.0,100,37.06,0,80,40.76,High,Enhanced due diligence
+C0445,Client_0445 Ltd,Hong Kong,Southeast Asia,Manufacturing,23,4,Yes,No,Virtual account,337833,25,0.24,No,No,No,No,No,Yes,76.45,36.0,25.0,56,43.29,0,80,36.01,EDD Required,Escalate to compliance team
+C0446,Client_0446 Ltd,United Arab Emirates,Hong Kong,FinTech,13,1,Yes,No,Investment product access,790584,29,0.56,No,No,No,Yes,Yes,Yes,32.8,39.0,55.0,14,50.06,0,0,28.16,Low,Standard onboarding
+C0447,Client_0447 Ltd,High-Risk Jurisdiction B,Europe,Online Gaming,10,3,Yes,Yes,Cross-border payment,1607931,35,0.53,No,No,No,Yes,Yes,No,45.93,87.0,80.0,42,57.94,0,30,50.29,Medium,Compliance review
+C0448,Client_0448 Ltd,United Kingdom,Offshore Financial Centre,FinTech,6,1,Yes,No,Investment product access,510224,28,0.24,No,No,No,Yes,Yes,Yes,55.35,40.0,55.0,14,46.57,0,0,27.66,Low,Standard onboarding
+C0449,Client_0449 Ltd,Mainland China,Offshore Financial Centre,FinTech,17,2,Yes,No,Cross-border payment,253759,26,0.39,No,No,No,Yes,No,Yes,22.77,49.0,55.0,28,36.3,0,35,33.01,Low,Standard onboarding
+C0450,Client_0450 Ltd,United Kingdom,Hong Kong,Trading,27,4,No,Yes,Investment product access,230021,24,0.57,No,No,No,Yes,No,Yes,40.4,44.0,45.0,100,44.33,0,35,42.92,High,Enhanced due diligence
+C0451,Client_0451 Ltd,Mainland China,Southeast Asia,Professional Services,26,3,Yes,No,Investment product access,423961,27,0.35,No,No,No,Yes,Yes,Yes,36.14,39.0,35.0,42,37.98,0,0,26.95,Low,Standard onboarding
+C0452,Client_0452 Ltd,Cayman Islands,Hong Kong,FinTech,8,2,Yes,No,Cross-border payment,216280,39,0.13,No,No,No,Yes,No,Yes,30.7,51.0,55.0,28,31.39,0,35,32.43,Low,Standard onboarding
+C0453,Client_0453 Ltd,United Arab Emirates,Hong Kong,Crypto-related,15,2,Yes,Yes,Corporate account,293502,20,0.37,Yes,No,Yes,Yes,No,Yes,32.33,59.0,85.0,28,37.72,100,35,59.79,EDD Required,Escalate to compliance team
+C0454,Client_0454 Ltd,Mainland China,Mainland China,Online Gaming,22,3,Yes,No,Investment product access,84299,29,0.22,Yes,No,No,Yes,Yes,No,66.46,35.0,80.0,42,34.79,50,30,45.26,Medium,Compliance review
+C0455,Client_0455 Ltd,Mainland China,High-Risk Region,Trading,19,3,Yes,Yes,Virtual account,888293,29,0.58,No,No,No,Yes,Yes,Yes,28.83,77.0,45.0,42,49.77,0,0,38.4,Low,Standard onboarding
+C0456,Client_0456 Ltd,Mainland China,Offshore Financial Centre,Manufacturing,3,2,Yes,No,Investment product access,77638,30,0.58,No,No,No,Yes,No,Yes,54.46,49.0,25.0,28,41.39,0,35,29.53,Low,Standard onboarding
+C0457,Client_0457 Ltd,High-Risk Jurisdiction B,Middle East,Trading,18,4,Yes,Yes,FX service,157611,30,0.49,No,No,No,Yes,Yes,Yes,48.92,99.0,45.0,56,44.03,0,0,43.76,Medium,Compliance review
+C0458,Client_0458 Ltd,Singapore,Southeast Asia,Import/Export,2,1,Yes,Yes,Cross-border payment,267692,31,0.37,No,No,No,Yes,Yes,No,11.27,50.0,50.0,14,33.5,0,30,29.3,Low,Standard onboarding
+C0459,Client_0459 Ltd,British Virgin Islands,Southeast Asia,Online Gaming,4,1,Yes,No,Virtual account,1777977,34,0.29,Yes,No,No,Yes,No,Yes,53.42,60.0,80.0,14,53.43,50,35,50.29,Medium,Compliance review
+C0460,Client_0460 Ltd,United Kingdom,Southeast Asia,Trading,20,2,Yes,No,FX service,159105,21,0.68,No,No,No,Yes,Yes,Yes,10.9,30.0,45.0,28,41.18,0,0,25.19,Low,Standard onboarding
+C0461,Client_0461 Ltd,United Kingdom,Southeast Asia,Professional Services,4,5,Yes,No,FX service,124740,30,0.07,No,No,No,Yes,No,No,55.82,30.0,35.0,70,34.91,0,65,35.23,Low,Standard onboarding
+C0462,Client_0462 Ltd,Mainland China,Southeast Asia,FinTech,11,1,Yes,No,Trade finance,139970,21,0.23,No,No,Yes,Yes,Yes,Yes,30.84,39.0,55.0,14,33.92,60,0,36.93,Low,Standard onboarding
+C0463,Client_0463 Ltd,High-Risk Jurisdiction A,Mainland China,Manufacturing,18,1,No,Yes,FX service,1275562,22,0.33,No,No,No,Yes,Yes,Yes,42.18,88.0,25.0,59,46.19,0,0,39.44,High,Enhanced due diligence
+C0464,Client_0464 Ltd,Hong Kong,Mainland China,Trading,20,1,Yes,Yes,Cross-border payment,20000,30,0.42,No,No,No,No,No,Yes,13.53,52.0,45.0,14,29.21,0,80,33.09,EDD Required,Escalate to compliance team
+C0465,Client_0465 Ltd,United Kingdom,High-Risk Region,Real Estate,14,4,Yes,Yes,Corporate account,89077,31,0.31,No,No,Yes,Yes,Yes,Yes,44.69,68.0,60.0,56,32.69,60,0,49.54,Medium,Compliance review
+C0466,Client_0466 Ltd,United Arab Emirates,Southeast Asia,Real Estate,3,1,Yes,No,Cross-border payment,3727651,25,0.39,No,No,No,Yes,Yes,No,62.39,45.0,60.0,14,57.73,0,30,34.65,Low,Standard onboarding
+C0467,Client_0467 Ltd,United Kingdom,High-Risk Region,Import/Export,24,2,Yes,Yes,Corporate account,438398,28,0.11,No,No,No,Yes,Yes,Yes,24.25,68.0,50.0,28,29.6,0,0,31.22,Low,Standard onboarding
+C0468,Client_0468 Ltd,High-Risk Jurisdiction A,Mainland China,Trading,29,5,Yes,Yes,Virtual account,80339,24,0.33,No,No,No,Yes,Yes,Yes,28.64,88.0,45.0,70,29.98,0,0,40.85,Medium,Compliance review
+C0469,Client_0469 Ltd,Mainland China,Southeast Asia,Real Estate,27,1,No,No,FX service,232834,34,0.69,No,No,No,No,Yes,Yes,52.0,39.0,60.0,59,49.65,0,45,40.08,High,Enhanced due diligence
+C0470,Client_0470 Ltd,Singapore,Mainland China,Manufacturing,23,2,Yes,No,FX service,259745,28,0.66,No,No,No,No,Yes,Yes,52.55,26.0,25.0,28,49.01,0,45,27.45,Low,Standard onboarding
+C0471,Client_0471 Ltd,Singapore,Hong Kong,Online Gaming,13,2,Yes,No,Trade finance,565873,28,0.39,No,No,No,Yes,No,Yes,0.0,24.0,80.0,28,39.25,0,35,32.35,Low,Standard onboarding
+C0472,Client_0472 Ltd,Singapore,Mainland China,Manufacturing,27,3,Yes,Yes,Investment product access,1528049,34,0.15,No,No,No,Yes,No,No,86.34,46.0,25.0,42,56.52,0,65,37.05,EDD Required,Escalate to compliance team
+C0473,Client_0473 Ltd,Mainland China,Mainland China,Manufacturing,15,2,Yes,No,Corporate account,358094,21,0.25,No,No,No,Yes,Yes,Yes,53.63,35.0,25.0,28,38.98,0,0,22.75,Low,Standard onboarding
+C0474,Client_0474 Ltd,Mainland China,Offshore Financial Centre,Import/Export,5,2,Yes,No,Trade finance,141522,27,0.19,No,No,No,No,Yes,No,57.33,49.0,50.0,28,38.22,0,75,36.64,Low,Standard onboarding
+C0475,Client_0475 Ltd,Hong Kong,Hong Kong,Import/Export,26,1,Yes,No,Cross-border payment,533431,30,0.35,No,No,Yes,Yes,Yes,Yes,38.84,30.0,50.0,14,46.02,60,0,36.8,Low,Standard onboarding
+C0476,Client_0476 Ltd,Hong Kong,Europe,Import/Export,10,3,Yes,No,Cross-border payment,120783,25,0.22,No,No,No,No,Yes,Yes,1.18,28.0,50.0,42,27.74,0,45,29.45,Low,Standard onboarding
+C0477,Client_0477 Ltd,Singapore,Southeast Asia,Import/Export,29,3,No,No,Trade finance,86393,42,0.12,No,No,No,Yes,No,Yes,56.84,30.0,50.0,87,36.62,0,35,37.37,High,Enhanced due diligence
+C0478,Client_0478 Ltd,United Kingdom,Hong Kong,Charity/Non-profit,12,1,Yes,No,Investment product access,41777,28,0.34,Yes,No,No,Yes,Yes,Yes,29.57,24.0,65.0,14,30.41,50,0,32.73,Low,Standard onboarding
+C0479,Client_0479 Ltd,United Kingdom,Southeast Asia,Import/Export,27,2,Yes,No,Corporate account,50760,24,0.65,Yes,No,No,Yes,No,Yes,53.97,30.0,50.0,28,43.04,50,35,39.81,Low,Standard onboarding
+C0480,Client_0480 Ltd,Singapore,Mainland China,Import/Export,17,4,Yes,No,Cross-border payment,99067,33,0.13,No,No,No,Yes,Yes,Yes,37.19,26.0,50.0,56,26.69,0,0,26.44,Low,Standard onboarding
+C0481,Client_0481 Ltd,Singapore,High-Risk Region,Import/Export,15,1,No,Yes,Virtual account,74773,35,0.51,No,No,No,Yes,Yes,Yes,47.24,68.0,50.0,59,38.2,0,0,37.59,High,Enhanced due diligence
+C0482,Client_0482 Ltd,Mainland China,Middle East,Manufacturing,9,1,No,Yes,Trade finance,332115,27,0.37,No,No,No,Yes,No,Yes,24.95,63.0,25.0,59,36.24,0,35,35.95,High,Enhanced due diligence
+C0483,Client_0483 Ltd,United Kingdom,Middle East,FinTech,26,2,Yes,No,Virtual account,73174,32,0.64,No,No,Yes,Yes,Yes,Yes,61.02,34.0,55.0,28,44.2,60,0,40.09,Medium,Compliance review
+C0484,Client_0484 Ltd,Hong Kong,Southeast Asia,Trading,2,1,Yes,No,Cross-border payment,20000,29,0.13,No,No,No,Yes,No,Yes,15.86,36.0,45.0,14,22.42,0,35,24.03,Low,Standard onboarding
+C0485,Client_0485 Ltd,Mainland China,Mainland China,FinTech,15,1,Yes,Yes,FX service,85484,35,0.31,No,No,No,Yes,No,Yes,91.4,55.0,55.0,14,42.03,0,35,33.26,EDD Required,Escalate to compliance team
+C0486,Client_0486 Ltd,Singapore,Offshore Financial Centre,Manufacturing,12,2,No,No,Investment product access,151470,25,0.56,No,No,No,Yes,Yes,Yes,91.23,40.0,25.0,73,54.25,0,0,33.55,High,Enhanced due diligence
+C0487,Client_0487 Ltd,Singapore,Hong Kong,Charity/Non-profit,17,1,Yes,No,Trade finance,132528,24,0.47,No,No,No,Yes,Yes,Yes,77.92,24.0,65.0,14,49.33,0,0,26.52,Low,Standard onboarding
+C0488,Client_0488 Ltd,Hong Kong,Mainland China,Import/Export,8,2,Yes,No,Corporate account,1109616,24,0.4,No,No,No,Yes,Yes,Yes,70.06,32.0,50.0,28,53.51,0,0,28.8,Low,Standard onboarding
+C0489,Client_0489 Ltd,United Kingdom,Hong Kong,Crypto-related,20,3,Yes,No,Investment product access,131460,30,0.25,Yes,No,No,No,No,Yes,40.14,24.0,85.0,42,36.28,50,80,49.11,Medium,Compliance review
+C0490,Client_0490 Ltd,United Kingdom,Middle East,Import/Export,12,2,Yes,No,Cross-border payment,585911,31,0.67,No,No,Yes,No,No,No,67.66,34.0,50.0,28,59.78,60,100,52.46,Medium,Compliance review
+C0491,Client_0491 Ltd,United Arab Emirates,Europe,Manufacturing,6,1,Yes,No,Cross-border payment,238236,14,0.4,No,No,No,Yes,Yes,Yes,39.88,37.0,25.0,14,39.98,0,0,21.25,Low,Standard onboarding
+C0492,Client_0492 Ltd,United Kingdom,Middle East,Professional Services,6,3,Yes,No,Corporate account,232744,26,0.51,No,No,No,Yes,Yes,Yes,7.82,34.0,35.0,42,36.31,0,0,25.61,Low,Standard onboarding
+C0493,Client_0493 Ltd,United Kingdom,Middle East,FinTech,21,1,Yes,No,Trade finance,105305,25,0.58,No,No,No,Yes,Yes,No,75.07,34.0,55.0,14,51.51,0,30,30.45,Low,Standard onboarding
+C0494,Client_0494 Ltd,Hong Kong,Mainland China,Professional Services,8,3,Yes,No,Cross-border payment,228940,27,0.41,No,No,No,Yes,Yes,Yes,66.83,32.0,35.0,42,45.62,0,0,27.07,Low,Standard onboarding
+C0495,Client_0495 Ltd,British Virgin Islands,Offshore Financial Centre,Import/Export,10,2,Yes,No,FX service,112973,27,0.56,Yes,No,No,No,No,Yes,41.31,70.0,50.0,28,44.26,50,80,52.55,Medium,Compliance review
+C0496,Client_0496 Ltd,Singapore,Southeast Asia,FinTech,19,3,Yes,No,Corporate account,287801,29,0.33,No,No,No,Yes,No,Yes,15.05,30.0,55.0,42,33.26,0,35,30.7,Low,Standard onboarding
+C0497,Client_0497 Ltd,Singapore,Europe,Crypto-related,10,1,Yes,No,Trade finance,191712,31,0.56,No,No,No,Yes,Yes,Yes,29.1,22.0,85.0,14,41.82,0,0,27.61,Low,Standard onboarding
+C0498,Client_0498 Ltd,United Kingdom,Mainland China,FinTech,12,1,Yes,Yes,Trade finance,94407,28,0.08,No,No,No,Yes,Yes,Yes,1.93,46.0,55.0,14,18.39,0,0,23.23,Low,Standard onboarding
+C0499,Client_0499 Ltd,Hong Kong,High-Risk Region,Trading,8,2,Yes,Yes,Virtual account,654675,31,0.65,No,No,No,Yes,Yes,Yes,62.79,74.0,45.0,28,58.31,0,0,37.41,Low,Standard onboarding
+C0500,Client_0500 Ltd,Singapore,Hong Kong,Real Estate,11,1,Yes,No,FX service,372071,33,0.13,No,No,Yes,No,Yes,Yes,6.73,24.0,60.0,14,26.6,60,45,37.72,Low,Standard onboarding

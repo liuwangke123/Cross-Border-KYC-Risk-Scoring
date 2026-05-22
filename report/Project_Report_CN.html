@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>跨境金融客户准入与 KYC AML 风险评分系统项目报告</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 30px;
+            line-height: 1.65;
+            color: #222;
+            background: #fff;
+        }
+        h1 {
+            color: #1F4E78;
+            border-bottom: 3px solid #1F4E78;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1F4E78;
+            margin-top: 32px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 6px;
+        }
+        h3 {
+            color: #333;
+            margin-top: 24px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 16px 0;
+            font-size: 14px;
+        }
+        th {
+            background-color: #D9EAF7;
+            font-weight: bold;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 8px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+        @media print {
+            body {
+                margin: 20px auto;
+                max-width: 850px;
+            }
+            h1, h2, h3 {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+<h1 id="kycaml">跨境金融客户准入与 KYC/AML 风险评分系统项目报告</h1>
+<h2 id="1">1. 项目背景</h2>
+<p>跨境金融业务通常涉及客户注册地、经营区域、行业属性、交易行为、受益所有人结构、制裁风险、PEP 风险、负面新闻以及 KYC 文件完整性等多个风险维度。</p>
+<p>在客户准入阶段，金融机构需要对企业客户进行结构化风险评估，以判断客户是否可以进入标准开户流程，是否需要合规复核，是否需要强化尽职调查，或者是否需要升级至合规团队进一步审查。</p>
+<p>本项目基于模拟企业客户数据，构建一个规则型 KYC/AML 风险评分系统，并通过 Python 和 Excel 输出客户风险分层、异常客户清单、文件缺口分析和管理层风险看板。</p>
+<h2 id="2">2. 项目目标</h2>
+<p>本项目的目标是模拟一个跨境企业客户准入场景，展示如何将客户信息、交易特征、筛查结果和文件审核情况转化为可解释的风险评分结果。</p>
+<p>具体目标包括：</p>
+<ol>
+<li>构建模拟跨境企业客户数据集；</li>
+<li>设计 KYC/AML 风险评分框架；</li>
+<li>使用 Python 完成数据清洗、风险打分和客户分层；</li>
+<li>输出高风险客户和需强化尽调客户清单；</li>
+<li>使用 Excel 制作管理层风险看板；</li>
+<li>撰写评分方法说明和项目报告。</li>
+</ol>
+<h2 id="3">3. 数据设计</h2>
+<p>本项目使用 500 条模拟企业客户数据，不包含任何真实客户信息、个人数据或保密商业信息。</p>
+<p>模拟字段包括：</p>
+<ul>
+<li>客户编号和模拟公司名称；</li>
+<li>注册地和主要经营区域；</li>
+<li>行业类型和申请产品类型；</li>
+<li>企业经营年限；</li>
+<li>股权结构层级；</li>
+<li>最终受益所有人识别情况；</li>
+<li>高风险国家或地区暴露；</li>
+<li>预计月交易金额；</li>
+<li>预计月交易频率；</li>
+<li>主要交易对手集中度；</li>
+<li>PEP 标记；</li>
+<li>制裁名单命中；</li>
+<li>负面新闻标记；</li>
+<li>KYC 文件完整性；</li>
+<li>资金来源验证情况；</li>
+<li>业务目的清晰度；</li>
+<li>交易异常分数。</li>
+</ul>
+<h2 id="4">4. 风险评分框架</h2>
+<p>本项目采用规则型评分方法，将客户风险拆分为六个维度：</p>
+<table>
+<thead>
+<tr>
+<th>风险维度</th>
+<th style="text-align: right;">权重</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>地区风险</td>
+<td style="text-align: right;">20%</td>
+<td>反映客户注册地、经营区域和高风险地区暴露</td>
+</tr>
+<tr>
+<td>行业风险</td>
+<td style="text-align: right;">15%</td>
+<td>反映客户所属行业的固有风险</td>
+</tr>
+<tr>
+<td>股权结构复杂度风险</td>
+<td style="text-align: right;">15%</td>
+<td>反映股权层级和受益所有人识别情况</td>
+</tr>
+<tr>
+<td>交易行为风险</td>
+<td style="text-align: right;">20%</td>
+<td>反映交易金额、交易频率、交易对手集中度和异常分数</td>
+</tr>
+<tr>
+<td>筛查风险</td>
+<td style="text-align: right;">20%</td>
+<td>反映 PEP、制裁名单和负面新闻情况</td>
+</tr>
+<tr>
+<td>文件质量风险</td>
+<td style="text-align: right;">10%</td>
+<td>反映 KYC 文件完整性、资金来源验证和业务目的清晰度</td>
+</tr>
+</tbody>
+</table>
+<p>总风险分计算公式为：</p>
+<p>Total Risk Score<br />
+= 地区风险 × 20%<br />
++ 行业风险 × 15%<br />
++ 股权结构复杂度风险 × 15%<br />
++ 交易行为风险 × 20%<br />
++ 筛查风险 × 20%<br />
++ 文件质量风险 × 10%</p>
+<h2 id="5">5. 风险等级划分</h2>
+<p>客户被划分为四个风险等级：</p>
+<table>
+<thead>
+<tr>
+<th>风险等级</th>
+<th style="text-align: right;">分数范围</th>
+<th>建议处理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low</td>
+<td style="text-align: right;">0–39</td>
+<td>标准准入流程</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td style="text-align: right;">40–64</td>
+<td>合规复核</td>
+</tr>
+<tr>
+<td>High</td>
+<td style="text-align: right;">65–84</td>
+<td>强化尽职调查</td>
+</tr>
+<tr>
+<td>EDD Required</td>
+<td style="text-align: right;">85–100 或触发重大红旗</td>
+<td>升级至合规团队审查</td>
+</tr>
+</tbody>
+</table>
+<p>除分数规则外，项目还设置了覆盖规则。若客户触发重大风险信号，即使总分未达到最高区间，也可能被自动升级。</p>
+<p>主要覆盖规则包括：</p>
+<ul>
+<li>制裁名单命中，直接升级为 EDD Required；</li>
+<li>PEP 标记与负面新闻同时存在，升级为 EDD Required；</li>
+<li>最终受益所有人未识别，至少升级为 High；</li>
+<li>高风险地区暴露且 KYC 文件不完整，升级为 EDD Required；</li>
+<li>资金来源未验证且交易异常分数较高，升级为 EDD Required。</li>
+</ul>
+<h2 id="6">6. 输出结果</h2>
+<p>本项目最终输出以下内容：</p>
+<ol>
+<li><code>synthetic_clients.csv</code>：模拟客户数据；</li>
+<li><code>risk_scored_clients.xlsx</code>：完整客户风险评分工作簿；</li>
+<li><code>risk_dashboard.xlsx</code>：管理层风险看板；</li>
+<li><code>Project_Summary_EN.md</code>：英文项目摘要；</li>
+<li><code>Project_Report_CN.md</code>：中文项目报告；</li>
+<li><code>data_dictionary.md</code>：数据字典；</li>
+<li><code>scoring_framework.md</code>：评分框架说明。</li>
+</ol>
+<h2 id="7">7. 主要发现</h2>
+<p>在 500 个模拟企业客户中：</p>
+<ul>
+<li>316 个客户被划分为 Low Risk；</li>
+<li>77 个客户被划分为 Medium Risk；</li>
+<li>56 个客户被划分为 High Risk；</li>
+<li>51 个客户被划分为 EDD Required；</li>
+<li>233 个客户存在至少一项文件相关缺口；</li>
+<li>125 个客户存在至少一项筛查相关风险指标。</li>
+</ul>
+<p>从风险集中度看，高风险或需升级审查客户主要集中在部分行业和地区，例如制造业、贸易、金融科技、进出口、房地产、加密资产相关行业，以及部分离岸金融中心和高风险地区。</p>
+<h2 id="8">8. 管理层看板说明</h2>
+<p>Excel Dashboard 用于展示项目的主要分析结果，包括：</p>
+<ul>
+<li>客户总数；</li>
+<li>各风险等级客户数量；</li>
+<li>平均风险分；</li>
+<li>文件缺口客户数量；</li>
+<li>筛查命中客户数量；</li>
+<li>风险等级分布；</li>
+<li>高风险行业分布；</li>
+<li>高风险地区分布；</li>
+<li>文件缺口类型；</li>
+<li>PEP、制裁和负面新闻命中情况；</li>
+<li>重点升级客户案例。</li>
+</ul>
+<p>该看板模拟了风险管理或合规团队向管理层进行客户组合风险汇报的场景。</p>
+<h2 id="9">9. 项目价值</h2>
+<p>本项目展示了将 KYC/AML 风险概念转化为结构化数据分析流程的能力。</p>
+<p>项目价值主要体现在：</p>
+<ol>
+<li>将客户准入、风险识别、评分分层和升级审查串联成完整工作流；</li>
+<li>使用 Python 实现数据清洗、规则映射、风险评分和异常客户识别；</li>
+<li>使用 Excel 输出适合管理层阅读的风险看板；</li>
+<li>通过方法说明提升评分结果的可解释性；</li>
+<li>模拟金融犯罪合规、跨境金融风控、客户尽调和金融科技产品风险控制岗位中的实际工作场景。</li>
+</ol>
+<h2 id="10">10. 局限性</h2>
+<p>本项目为作品集展示项目，存在以下局限性：</p>
+<ol>
+<li>数据为模拟数据，不代表真实客户组合；</li>
+<li>评分规则为简化规则，不代表任何金融机构的内部模型；</li>
+<li>权重设置基于项目假设，未经过真实业务数据校准；</li>
+<li>未接入真实制裁名单、PEP 数据库或负面新闻数据源；</li>
+<li>未进行模型验证、独立审查或持续监控机制设计。</li>
+</ol>
+<p>在真实金融机构中，KYC/AML 风险评分系统还需要结合监管要求、内部政策、历史案例、模型治理、独立验证和持续监测流程。</p>
+<h2 id="11">11. 结论</h2>
+<p>本项目构建了一个完整的跨境企业客户 KYC/AML 风险评分和看板展示流程。项目覆盖了数据设计、风险评分、覆盖规则、客户分层、异常识别、Excel 看板和方法说明等关键环节。</p>
+<p>该项目可以用于展示本人在跨境金融、客户尽调、金融犯罪合规、风险控制、数据分析和结构化报告方面的综合能力。</p>
+</body>
+</html>

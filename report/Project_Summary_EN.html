@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cross-Border KYC AML Risk Scoring Project Summary</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 30px;
+            line-height: 1.65;
+            color: #222;
+            background: #fff;
+        }
+        h1 {
+            color: #1F4E78;
+            border-bottom: 3px solid #1F4E78;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1F4E78;
+            margin-top: 32px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 6px;
+        }
+        h3 {
+            color: #333;
+            margin-top: 24px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 16px 0;
+            font-size: 14px;
+        }
+        th {
+            background-color: #D9EAF7;
+            font-weight: bold;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 8px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 12px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+        @media print {
+            body {
+                margin: 20px auto;
+                max-width: 850px;
+            }
+            h1, h2, h3 {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+<h1 id="cross-border-client-onboarding-kycaml-risk-scoring-dashboard">Cross-Border Client Onboarding &amp; KYC/AML Risk Scoring Dashboard</h1>
+<h2 id="project-overview">Project Overview</h2>
+<p>This project simulates a cross-border corporate client onboarding scenario and develops a rule-based KYC/AML risk scoring workflow.</p>
+<p>The objective is to demonstrate how structured client information, risk indicators and documentation checks can be used to classify corporate clients into different KYC/AML risk levels and identify cases requiring enhanced due diligence.</p>
+<h2 id="business-context">Business Context</h2>
+<p>Cross-border financial services involve multiple risk dimensions, including jurisdiction risk, sector risk, ownership complexity, transaction behaviour, sanctions exposure, politically exposed person indicators, adverse news and documentation quality.</p>
+<p>A structured risk scoring workflow can help compliance and risk teams prioritise review resources, identify high-risk clients and maintain a clear audit trail for onboarding decisions.</p>
+<h2 id="dataset">Dataset</h2>
+<p>The project uses a synthetic dataset of 500 corporate clients. No real client data, personal data or confidential business information is used.</p>
+<p>The dataset includes:</p>
+<ul>
+<li>Client registration jurisdiction and operating region</li>
+<li>Industry sector and requested product type</li>
+<li>Ownership complexity and UBO identification status</li>
+<li>Expected transaction amount and frequency</li>
+<li>Counterparty concentration and transaction anomaly score</li>
+<li>PEP, sanctions and adverse news indicators</li>
+<li>KYC documentation completeness, source of funds verification and business purpose clarity</li>
+</ul>
+<h2 id="methodology">Methodology</h2>
+<p>The scoring framework uses six risk dimensions:</p>
+<table>
+<thead>
+<tr>
+<th>Risk Dimension</th>
+<th style="text-align: right;">Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jurisdiction Risk</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Sector Risk</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Ownership Complexity Risk</td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>Transaction Behaviour Risk</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Screening Risk</td>
+<td style="text-align: right;">20%</td>
+</tr>
+<tr>
+<td>Documentation Risk</td>
+<td style="text-align: right;">10%</td>
+</tr>
+</tbody>
+</table>
+<p>Clients are classified into four categories:</p>
+<table>
+<thead>
+<tr>
+<th>Risk Level</th>
+<th>Suggested Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Low</td>
+<td>Standard onboarding</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>Compliance review</td>
+</tr>
+<tr>
+<td>High</td>
+<td>Enhanced due diligence</td>
+</tr>
+<tr>
+<td>EDD Required</td>
+<td>Escalation to compliance team</td>
+</tr>
+</tbody>
+</table>
+<p>Override rules are applied for major red flags, including sanctions hits, PEP combined with adverse news, unidentified UBO, high-risk country exposure with incomplete documentation, and unverified source of funds combined with high anomaly scores.</p>
+<h2 id="key-outputs">Key Outputs</h2>
+<p>The project produces:</p>
+<ul>
+<li>A synthetic client dataset</li>
+<li>A full client risk register</li>
+<li>A high-risk and EDD escalation list</li>
+<li>A documentation gap analysis</li>
+<li>A screening hit summary</li>
+<li>An Excel dashboard for management-level reporting</li>
+<li>A methodology note explaining the scoring framework</li>
+</ul>
+<h2 id="key-findings">Key Findings</h2>
+<p>In the synthetic portfolio of 500 clients:</p>
+<ul>
+<li>316 clients are classified as Low Risk</li>
+<li>77 clients are classified as Medium Risk</li>
+<li>56 clients are classified as High Risk</li>
+<li>51 clients require Enhanced Due Diligence or escalation</li>
+<li>233 clients have at least one documentation-related gap</li>
+<li>125 clients have at least one screening-related indicator</li>
+</ul>
+<p>The dashboard highlights risk concentration by sector, jurisdiction, documentation quality and screening indicators.</p>
+<h2 id="tools-used">Tools Used</h2>
+<ul>
+<li>Python</li>
+<li>pandas</li>
+<li>NumPy</li>
+<li>Excel</li>
+<li>xlsxwriter</li>
+<li>GitHub</li>
+</ul>
+<h2 id="business-value">Business Value</h2>
+<p>This project demonstrates the ability to translate KYC/AML concepts into a structured analytical workflow. It combines data preparation, rule-based risk scoring, exception identification, dashboard reporting and compliance-style documentation.</p>
+<p>The workflow is relevant to roles in financial crime compliance, client onboarding, KYC/AML operations, cross-border financial services, risk analytics and fintech product risk control.</p>
+<h2 id="disclaimer">Disclaimer</h2>
+<p>This project is for portfolio demonstration only. It uses synthetic data and a simplified rule-based scoring framework. It does not represent a validated institutional AML model or any specific financial institution's internal policy.</p>
+</body>
+</html>
