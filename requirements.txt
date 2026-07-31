@@ -3,4 +3,4 @@ numpy
 openpyxl
 xlsxwriter
 matplotlib
-jupytermarkdown
+markdown

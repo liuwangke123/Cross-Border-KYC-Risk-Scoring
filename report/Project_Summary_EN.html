@@ -1,194 +1,139 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Cross-Border KYC AML Risk Scoring Project Summary</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 0 30px;
-            line-height: 1.65;
-            color: #222;
-            background: #fff;
-        }
-        h1 {
-            color: #1F4E78;
-            border-bottom: 3px solid #1F4E78;
-            padding-bottom: 10px;
-        }
-        h2 {
-            color: #1F4E78;
-            margin-top: 32px;
-            border-bottom: 1px solid #ddd;
-            padding-bottom: 6px;
-        }
-        h3 {
-            color: #333;
-            margin-top: 24px;
-        }
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            margin: 16px 0;
-            font-size: 14px;
-        }
-        th {
-            background-color: #D9EAF7;
-            font-weight: bold;
-        }
-        th, td {
-            border: 1px solid #999;
-            padding: 8px 10px;
-            text-align: left;
-            vertical-align: top;
-        }
-        code {
-            background: #f4f4f4;
-            padding: 2px 5px;
-            border-radius: 4px;
-        }
-        pre {
-            background: #f4f4f4;
-            padding: 12px;
-            border-radius: 6px;
-            overflow-x: auto;
-        }
-        @media print {
-            body {
-                margin: 20px auto;
-                max-width: 850px;
-            }
-            h1, h2, h3 {
-                page-break-after: avoid;
-            }
-            table {
-                page-break-inside: avoid;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merchant Onboarding &amp; KYC/KYB Risk Decision Workflow</title>
+  <style>
+    :root { --navy: #17365D; --blue: #4472C4; --light: #EAF2F8; --text: #24313F; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 960px; margin: 40px auto; padding: 0 32px 60px; line-height: 1.7; color: var(--text); background: #fff; }
+    h1 { color: var(--navy); border-bottom: 4px solid var(--blue); padding-bottom: 12px; line-height: 1.25; }
+    h2 { color: var(--navy); margin-top: 34px; border-bottom: 1px solid #C9D7E5; padding-bottom: 6px; }
+    h3 { color: #2F5597; margin-top: 24px; }
+    table { border-collapse: collapse; width: 100%; margin: 18px 0 24px; font-size: 14px; }
+    th { background: var(--blue); color: #fff; font-weight: 600; }
+    th, td { border: 1px solid #C7D1DD; padding: 9px 11px; text-align: left; vertical-align: top; }
+    tr:nth-child(even) td { background: #F7FAFD; }
+    code { background: #EEF3F8; padding: 2px 5px; border-radius: 4px; }
+    strong { color: var(--navy); }
+    @media print { body { max-width: none; margin: 12mm; padding: 0; } h1, h2, h3 { page-break-after: avoid; } table { page-break-inside: avoid; } }
+  </style>
 </head>
 <body>
-<h1 id="cross-border-client-onboarding-kycaml-risk-scoring-dashboard">Cross-Border Client Onboarding &amp; KYC/AML Risk Scoring Dashboard</h1>
-<h2 id="project-overview">Project Overview</h2>
-<p>This project simulates a cross-border corporate client onboarding scenario and develops a rule-based KYC/AML risk scoring workflow.</p>
-<p>The objective is to demonstrate how structured client information, risk indicators and documentation checks can be used to classify corporate clients into different KYC/AML risk levels and identify cases requiring enhanced due diligence.</p>
-<h2 id="business-context">Business Context</h2>
-<p>Cross-border financial services involve multiple risk dimensions, including jurisdiction risk, sector risk, ownership complexity, transaction behaviour, sanctions exposure, politically exposed person indicators, adverse news and documentation quality.</p>
-<p>A structured risk scoring workflow can help compliance and risk teams prioritise review resources, identify high-risk clients and maintain a clear audit trail for onboarding decisions.</p>
-<h2 id="dataset">Dataset</h2>
-<p>The project uses a synthetic dataset of 500 corporate clients. No real client data, personal data or confidential business information is used.</p>
-<p>The dataset includes:</p>
+<h1 id="merchant-onboarding-kyckyb-risk-decision-workflow">Merchant Onboarding &amp; KYC/KYB Risk Decision Workflow</h1>
+<h2 id="project-summary">Project Summary</h2>
+<p>This portfolio project simulates merchant onboarding at a payment institution or fintech platform. It demonstrates how synthetic merchant applications can move from intake through KYB/KYC evidence checks, MCC and business-model assessment, screening red flags, payment-exposure review, explainable rule-based decisions, operational routing, and management reporting.</p>
+<p>The workflow is illustrative only. It does not reproduce or claim to represent the internal systems, policies, or data of any named company.</p>
+<h2 id="synthetic-dataset">Synthetic Dataset</h2>
 <ul>
-<li>Client registration jurisdiction and operating region</li>
-<li>Industry sector and requested product type</li>
-<li>Ownership complexity and UBO identification status</li>
-<li>Expected transaction amount and frequency</li>
-<li>Counterparty concentration and transaction anomaly score</li>
-<li>PEP, sanctions and adverse news indicators</li>
-<li>KYC documentation completeness, source of funds verification and business purpose clarity</li>
+<li>500 reproducible synthetic merchant applications generated with a fixed NumPy random seed.</li>
+<li>Synthetic names follow the pattern <code>Merchant_0001 Ltd</code>; no real company names or website URLs are used.</li>
+<li>The dataset covers merchant identity, entity and country fields, MCC/business model, website checks, expected TPV and transaction exposure, KYB/KYC documentation, ownership, screening flags, and policy red flags.</li>
+<li>Application dates in the current run range from 2025-01-01 to 2026-06-28.</li>
 </ul>
-<h2 id="methodology">Methodology</h2>
-<p>The scoring framework uses six risk dimensions:</p>
+<h2 id="merchant-onboarding-decision-workflow">Merchant Onboarding Decision Workflow</h2>
+<ol>
+<li><strong>Merchant application intake</strong> captures legal-entity, country, business category, MCC, business model, website, and expected payment information.</li>
+<li><strong>KYB/KYC documentation checks</strong> assess the business licence, UBO, director identity, settlement bank account, source of funds, and business purpose.</li>
+<li><strong>MCC and business-model risk</strong> identifies elevated, restricted, and prohibited activity.</li>
+<li><strong>Screening red flags</strong> cover synthetic sanctions, PEP, adverse-media, jurisdiction, and prior-processor indicators.</li>
+<li><strong>Payment exposure indicators</strong> assess TPV, cross-border/CNP activity, refund and chargeback proxies, and fulfillment delay.</li>
+<li><strong>The rule-based decision engine</strong> applies hard-stop rejects, mandatory review rules, conditional approval rules, and standard approval.</li>
+<li><strong>Operational routing</strong> assigns a review queue, SLA priority, recommended action, and reason-code trail.</li>
+<li><strong>Dashboard reporting</strong> summarises KPIs, decisions, risk bands, reasons, queues, documentation gaps, screening flags, and top-priority cases.</li>
+</ol>
+<h2 id="decision-outcomes-and-key-results">Decision Outcomes and Key Results</h2>
 <table>
 <thead>
 <tr>
-<th>Risk Dimension</th>
-<th style="text-align: right;">Weight</th>
+<th>Decision Outcome</th>
+<th style="text-align: right;">Applications</th>
+<th style="text-align: right;">Rate</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Jurisdiction Risk</td>
-<td style="text-align: right;">20%</td>
+<td>Approve</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">28.0%</td>
 </tr>
 <tr>
-<td>Sector Risk</td>
-<td style="text-align: right;">15%</td>
+<td>Conditional Approve</td>
+<td style="text-align: right;">151</td>
+<td style="text-align: right;">30.2%</td>
 </tr>
 <tr>
-<td>Ownership Complexity Risk</td>
-<td style="text-align: right;">15%</td>
+<td>Manual Review</td>
+<td style="text-align: right;">199</td>
+<td style="text-align: right;">39.8%</td>
 </tr>
 <tr>
-<td>Transaction Behaviour Risk</td>
-<td style="text-align: right;">20%</td>
-</tr>
-<tr>
-<td>Screening Risk</td>
-<td style="text-align: right;">20%</td>
-</tr>
-<tr>
-<td>Documentation Risk</td>
-<td style="text-align: right;">10%</td>
+<td>Reject</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2.0%</td>
 </tr>
 </tbody>
 </table>
-<p>Clients are classified into four categories:</p>
+<ul>
+<li>Combined approval rate (Approve plus Conditional Approve): <strong>58.2%</strong>.</li>
+<li>Average auxiliary merchant risk score: <strong>18.5 / 100</strong>.</li>
+<li>Applications with at least one documentation gap: <strong>185</strong>.</li>
+<li>Applications with at least one core synthetic screening flag: <strong>62</strong>.</li>
+<li>High or urgent SLA cases: <strong>209</strong>.</li>
+</ul>
+<h2 id="top-reason-codes">Top Reason Codes</h2>
 <table>
 <thead>
 <tr>
-<th>Risk Level</th>
-<th>Suggested Action</th>
+<th>Reason Code</th>
+<th style="text-align: right;">Cases</th>
+<th style="text-align: right;">Share of Applications</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Low</td>
-<td>Standard onboarding</td>
+<td>DOC_MISSING</td>
+<td style="text-align: right;">153</td>
+<td style="text-align: right;">30.6%</td>
 </tr>
 <tr>
-<td>Medium</td>
-<td>Compliance review</td>
+<td>CLEAN_LOW_RISK</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">28.0%</td>
 </tr>
 <tr>
-<td>High</td>
-<td>Enhanced due diligence</td>
+<td>HIGH_CHARGEBACK_PROXY</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">15.8%</td>
 </tr>
 <tr>
-<td>EDD Required</td>
-<td>Escalation to compliance team</td>
+<td>HIGH_RISK_MCC</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">14.0%</td>
+</tr>
+<tr>
+<td>WEBSITE_MISMATCH</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">13.4%</td>
 </tr>
 </tbody>
 </table>
-<p>Override rules are applied for major red flags, including sanctions hits, PEP combined with adverse news, unidentified UBO, high-risk country exposure with incomplete documentation, and unverified source of funds combined with high anomaly scores.</p>
-<h2 id="key-outputs">Key Outputs</h2>
-<p>The project produces:</p>
+<p>Reason codes are non-exclusive: one application can contribute to multiple codes. <code>merchant_risk_score</code> is an auxiliary prioritisation indicator and is not the sole decision factor; policy overrides determine hard-stop and mandatory-review outcomes.</p>
+<h2 id="project-outputs">Project Outputs</h2>
 <ul>
-<li>A synthetic client dataset</li>
-<li>A full client risk register</li>
-<li>A high-risk and EDD escalation list</li>
-<li>A documentation gap analysis</li>
-<li>A screening hit summary</li>
-<li>An Excel dashboard for management-level reporting</li>
-<li>A methodology note explaining the scoring framework</li>
+<li><code>data/synthetic_merchant_applications.csv</code></li>
+<li><code>outputs/merchant_decision_output.xlsx</code></li>
+<li><code>outputs/merchant_onboarding_dashboard.xlsx</code></li>
+<li><code>docs/data_dictionary.md</code></li>
+<li><code>docs/decision_framework.md</code></li>
+<li>English and Chinese Markdown/HTML reports in <code>report/</code></li>
 </ul>
-<h2 id="key-findings">Key Findings</h2>
-<p>In the synthetic portfolio of 500 clients:</p>
+<h2 id="limitations-and-disclaimer">Limitations and Disclaimer</h2>
 <ul>
-<li>316 clients are classified as Low Risk</li>
-<li>77 clients are classified as Medium Risk</li>
-<li>56 clients are classified as High Risk</li>
-<li>51 clients require Enhanced Due Diligence or escalation</li>
-<li>233 clients have at least one documentation-related gap</li>
-<li>125 clients have at least one screening-related indicator</li>
+<li>Synthetic data only; no real merchant, customer, transaction, or payment data.</li>
+<li>Simplified manually designed rule-based workflow; no machine-learning model and no real-policy calibration.</li>
+<li>No real sanctions, PEP, adverse-media, company-registry, identity, bank-account, website-intelligence, or payment-data integration.</li>
+<li>Not a production risk engine, regulatory interpretation, or representation of any company's internal workflow.</li>
 </ul>
-<p>The dashboard highlights risk concentration by sector, jurisdiction, documentation quality and screening indicators.</p>
-<h2 id="tools-used">Tools Used</h2>
-<ul>
-<li>Python</li>
-<li>pandas</li>
-<li>NumPy</li>
-<li>Excel</li>
-<li>xlsxwriter</li>
-<li>GitHub</li>
-</ul>
-<h2 id="business-value">Business Value</h2>
-<p>This project demonstrates the ability to translate KYC/AML concepts into a structured analytical workflow. It combines data preparation, rule-based risk scoring, exception identification, dashboard reporting and compliance-style documentation.</p>
-<p>The workflow is relevant to roles in financial crime compliance, client onboarding, KYC/AML operations, cross-border financial services, risk analytics and fintech product risk control.</p>
-<h2 id="disclaimer">Disclaimer</h2>
-<p>This project is for portfolio demonstration only. It uses synthetic data and a simplified rule-based scoring framework. It does not represent a validated institutional AML model or any specific financial institution's internal policy.</p>
 </body>
 </html>

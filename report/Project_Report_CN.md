@@ -1,163 +1,114 @@
-# 跨境金融客户准入与 KYC/AML 风险评分系统项目报告
+# 商户准入与 KYC/KYB 风险决策工作流项目报告
 
-## 1. 项目背景
+## 一、项目概述
 
-跨境金融业务通常涉及客户注册地、经营区域、行业属性、交易行为、受益所有人结构、制裁风险、PEP 风险、负面新闻以及 KYC 文件完整性等多个风险维度。
+本项目模拟支付机构或金融科技平台在商户准入阶段的风险决策流程，覆盖 merchant application intake、KYB/KYC 文件核验、UBO 与董事身份信息、MCC / business model risk、screening red flags、payment exposure indicators、规则型决策引擎、人工复核分流、reason code summary 与管理层 dashboard reporting。
 
-在客户准入阶段，金融机构需要对企业客户进行结构化风险评估，以判断客户是否可以进入标准开户流程，是否需要合规复核，是否需要强化尽职调查，或者是否需要升级至合规团队进一步审查。
+项目仅用于作品集展示，不代表或声称复现任何特定支付机构、金融科技公司或金融机构的真实系统、政策、客户、商户或交易数据。
 
-本项目基于模拟企业客户数据，构建一个规则型 KYC/AML 风险评分系统，并通过 Python 和 Excel 输出客户风险分层、异常客户清单、文件缺口分析和管理层风险看板。
+## 二、数据集与可复现性
 
-## 2. 项目目标
+- 使用固定 NumPy random seed 生成 500 条 synthetic merchant applications。
+- 商户名称统一使用 `Merchant_0001 Ltd` 格式，不使用真实公司名称。
+- 不生成真实网站 URL，仅通过 `website_url_status` 和 `website_business_match` 表示网站状态及业务一致性。
+- 本次运行的申请日期范围为 2025-01-01 至 2026-06-28。
+- 数据、Excel 输出与 Markdown/HTML 报告均可通过四个 Python 脚本重新生成。
 
-本项目的目标是模拟一个跨境企业客户准入场景，展示如何将客户信息、交易特征、筛查结果和文件审核情况转化为可解释的风险评分结果。
+## 三、商户准入流程
 
-具体目标包括：
+### 1. Merchant application intake
 
-1. 构建模拟跨境企业客户数据集；
-2. 设计 KYC/AML 风险评分框架；
-3. 使用 Python 完成数据清洗、风险打分和客户分层；
-4. 输出高风险客户和需强化尽调客户清单；
-5. 使用 Excel 制作管理层风险看板；
-6. 撰写评分方法说明和项目报告。
+采集商户申请编号、合成商户名称、法律实体类型、注册地和经营地、经营年限、业务类别、MCC、业务模式、网站状态及预期支付活动。
 
-## 3. 数据设计
+### 2. KYB/KYC documentation check
 
-本项目使用 500 条模拟企业客户数据，不包含任何真实客户信息、个人数据或保密商业信息。
+核验营业或注册证明、UBO 识别、董事身份证明、结算银行账户、资金来源与业务目的。核心 KYB 缺口（例如未识别 UBO 或缺少营业证明）会进入 Manual Review。
 
-模拟字段包括：
+### 3. MCC / business model risk
 
-- 客户编号和模拟公司名称；
-- 注册地和主要经营区域；
-- 行业类型和申请产品类型；
-- 企业经营年限；
-- 股权结构层级；
-- 最终受益所有人识别情况；
-- 高风险国家或地区暴露；
-- 预计月交易金额；
-- 预计月交易频率；
-- 主要交易对手集中度；
-- PEP 标记；
-- 制裁名单命中；
-- 负面新闻标记；
-- KYC 文件完整性；
-- 资金来源验证情况；
-- 业务目的清晰度；
-- 交易异常分数。
+将 MCC 简化划分为 Standard、Higher Risk、Restricted 与 Prohibited，并结合 high-risk product、TPV 及其他红旗决定是否条件准入、人工复核或拒绝。
 
-## 4. 风险评分框架
+### 4. Screening red flags
 
-本项目采用规则型评分方法，将客户风险拆分为六个维度：
+使用纯合成指标模拟 sanctions、PEP、adverse media、high-risk country exposure、previous processor termination、restricted business 与 prohibited business。系统不连接任何真实名单或数据库。
 
-| 风险维度 | 权重 | 含义 |
-|---|---:|---|
-| 地区风险 | 20% | 反映客户注册地、经营区域和高风险地区暴露 |
-| 行业风险 | 15% | 反映客户所属行业的固有风险 |
-| 股权结构复杂度风险 | 15% | 反映股权层级和受益所有人识别情况 |
-| 交易行为风险 | 20% | 反映交易金额、交易频率、交易对手集中度和异常分数 |
-| 筛查风险 | 20% | 反映 PEP、制裁名单和负面新闻情况 |
-| 文件质量风险 | 10% | 反映 KYC 文件完整性、资金来源验证和业务目的清晰度 |
+### 5. Payment exposure indicators
 
-总风险分计算公式为：
+评估 expected monthly TPV、average ticket size、transaction count、cross-border / card-not-present、refund proxy、chargeback proxy 与 fulfillment delay。
 
-Total Risk Score  
-= 地区风险 × 20%  
-+ 行业风险 × 15%  
-+ 股权结构复杂度风险 × 15%  
-+ 交易行为风险 × 20%  
-+ 筛查风险 × 20%  
-+ 文件质量风险 × 10%
+## 四、规则型决策引擎
 
-## 5. 风险等级划分
+决策按优先级执行：
 
-客户被划分为四个风险等级：
+1. sanctions hit 或 prohibited business 触发 Reject。
+2. restricted business 与额外重大红旗组合时 Reject；否则 Manual Review。
+3. UBO 未识别、营业证明缺失、网站不可用或业务不一致、重要筛查红旗、高风险 MCC 加高 TPV、严重退款/拒付信号触发 Manual Review。
+4. 可管理的单一文件缺口或支付风险信号可触发 Conditional Approve，并附带限额、监控、reserve 或补充材料建议。
+5. 文件完整、无重大红旗的普通低风险商户进入 Approve。
 
-| 风险等级 | 分数范围 | 建议处理方式 |
-|---|---:|---|
-| Low | 0–39 | 标准准入流程 |
-| Medium | 40–64 | 合规复核 |
-| High | 65–84 | 强化尽职调查 |
-| EDD Required | 85–100 或触发重大红旗 | 升级至合规团队审查 |
+`merchant_risk_score` 仅为 0–100 的辅助指标，用于排序、risk band 与管理监控，不是唯一决策因素；硬性政策规则优先于分数。
 
-除分数规则外，项目还设置了覆盖规则。若客户触发重大风险信号，即使总分未达到最高区间，也可能被自动升级。
+## 五、决策结果
 
-主要覆盖规则包括：
+| 决策结果 | 申请数 | 占比 |
+|---|---:|---:|
+| Approve | 140 | 28.0% |
+| Conditional Approve | 151 | 30.2% |
+| Manual Review | 199 | 39.8% |
+| Reject | 10 | 2.0% |
 
-- 制裁名单命中，直接升级为 EDD Required；
-- PEP 标记与负面新闻同时存在，升级为 EDD Required；
-- 最终受益所有人未识别，至少升级为 High；
-- 高风险地区暴露且 KYC 文件不完整，升级为 EDD Required；
-- 资金来源未验证且交易异常分数较高，升级为 EDD Required。
+- 合并准入率（Approve + Conditional Approve）：**58.2%**。
+- 平均辅助风险分数：**18.5 / 100**。
+- 至少存在一项文件缺口的申请：**185**。
+- 至少存在一项核心合成筛查信号的申请：**62**。
+- High 或 Urgent SLA 案件：**209**。
 
-## 6. 输出结果
+## 六、人工复核分流
 
-本项目最终输出以下内容：
+| Review Queue | Manual Review Cases |
+|---|---:|
+| KYB Review | 104 |
+| Financial Crime Review | 72 |
+| Payment Risk Review | 23 |
 
-1. `synthetic_clients.csv`：模拟客户数据；
-2. `risk_scored_clients.xlsx`：完整客户风险评分工作簿；
-3. `risk_dashboard.xlsx`：管理层风险看板；
-4. `Project_Summary_EN.md`：英文项目摘要；
-5. `Project_Report_CN.md`：中文项目报告；
-6. `data_dictionary.md`：数据字典；
-7. `scoring_framework.md`：评分框架说明。
+复核队列用于展示运营分工：KYB Review 处理主体、UBO、文件与网站问题；Financial Crime Review 处理筛查与国家风险信号；Payment Risk Review 处理 MCC、TPV、拒付、退款与履约风险；拒绝案件进入 Senior Escalation 记录政策依据。
 
-## 7. 主要发现
+## 七、Reason Code Summary
 
-在 500 个模拟企业客户中：
+| Reason Code | 案件数 | 占申请总数 |
+|---|---:|---:|
+| DOC_MISSING | 153 | 30.6% |
+| CLEAN_LOW_RISK | 140 | 28.0% |
+| HIGH_CHARGEBACK_PROXY | 79 | 15.8% |
+| HIGH_RISK_MCC | 70 | 14.0% |
+| WEBSITE_MISMATCH | 67 | 13.4% |
+| HIGH_REFUND_PROXY | 53 | 10.6% |
+| UBO_NOT_IDENTIFIED | 46 | 9.2% |
+| HIGH_RISK_COUNTRY | 37 | 7.4% |
 
-- 316 个客户被划分为 Low Risk；
-- 77 个客户被划分为 Medium Risk；
-- 56 个客户被划分为 High Risk；
-- 51 个客户被划分为 EDD Required；
-- 233 个客户存在至少一项文件相关缺口；
-- 125 个客户存在至少一项筛查相关风险指标。
+Reason code 为非互斥统计，同一申请可能同时包含多个原因，便于审计、人工复核和管理层观察风险来源。
 
-从风险集中度看，高风险或需升级审查客户主要集中在部分行业和地区，例如制造业、贸易、金融科技、进出口、房地产、加密资产相关行业，以及部分离岸金融中心和高风险地区。
+## 八、Dashboard Reporting
 
-## 8. 管理层看板说明
+Excel Dashboard 提供 Total Applications、Approved、Conditional Approved、Manual Review、Rejected、Approval Rate、Manual Review Rate、Reject Rate、Average Risk Score 与 High Priority Cases 等 KPI，并展示：
 
-Excel Dashboard 用于展示项目的主要分析结果，包括：
+- Decision Status Distribution
+- Risk Band Distribution
+- Top Reason Codes
+- High-Risk MCC / Business Category
+- Documentation Gap Summary
+- Screening Red Flags Summary
+- Manual Review Queue by Type
+- Top Priority Review Cases
 
-- 客户总数；
-- 各风险等级客户数量；
-- 平均风险分；
-- 文件缺口客户数量；
-- 筛查命中客户数量；
-- 风险等级分布；
-- 高风险行业分布；
-- 高风险地区分布；
-- 文件缺口类型；
-- PEP、制裁和负面新闻命中情况；
-- 重点升级客户案例。
+## 九、业务价值
 
-该看板模拟了风险管理或合规团队向管理层进行客户组合风险汇报的场景。
+该项目展示如何把商户准入政策概念转化为结构化字段、透明规则、可解释 reason codes、运营分流与管理监控。其价值在于可追溯、可复现、便于面试展示，并能支持对 onboarding operations、payment risk、financial crime risk、KYB/KYC 与 risk analytics 的讨论。
 
-## 9. 项目价值
+## 十、局限性与免责声明
 
-本项目展示了将 KYC/AML 风险概念转化为结构化数据分析流程的能力。
-
-项目价值主要体现在：
-
-1. 将客户准入、风险识别、评分分层和升级审查串联成完整工作流；
-2. 使用 Python 实现数据清洗、规则映射、风险评分和异常客户识别；
-3. 使用 Excel 输出适合管理层阅读的风险看板；
-4. 通过方法说明提升评分结果的可解释性；
-5. 模拟金融犯罪合规、跨境金融风控、客户尽调和金融科技产品风险控制岗位中的实际工作场景。
-
-## 10. 局限性
-
-本项目为作品集展示项目，存在以下局限性：
-
-1. 数据为模拟数据，不代表真实客户组合；
-2. 评分规则为简化规则，不代表任何金融机构的内部模型；
-3. 权重设置基于项目假设，未经过真实业务数据校准；
-4. 未接入真实制裁名单、PEP 数据库或负面新闻数据源；
-5. 未进行模型验证、独立审查或持续监控机制设计。
-
-在真实金融机构中，KYC/AML 风险评分系统还需要结合监管要求、内部政策、历史案例、模型治理、独立验证和持续监测流程。
-
-## 11. 结论
-
-本项目构建了一个完整的跨境企业客户 KYC/AML 风险评分和看板展示流程。项目覆盖了数据设计、风险评分、覆盖规则、客户分层、异常识别、Excel 看板和方法说明等关键环节。
-
-该项目可以用于展示本人在跨境金融、客户尽调、金融犯罪合规、风险控制、数据分析和结构化报告方面的综合能力。
+- synthetic data only；不含任何真实商户、客户、交易或支付数据。
+- simplified rule-based workflow；规则未经真实机构数据校准。
+- 不连接真实 sanctions / PEP / adverse media、公司注册、身份、银行账户、网站情报或支付数据库。
+- 不包含生产系统所需的权限、审计日志、案件管理、法规映射、质量控制或人工反馈闭环。
+- not a production risk engine，不构成监管、合规、法律或业务建议，也不代表任何公司的内部政策或系统。

@@ -1,193 +1,157 @@
-# Cross-Border Client Onboarding & KYC/AML Risk Scoring Dashboard
+# Merchant Onboarding & KYC/KYB Risk Decision Workflow
 
 ## 1. Project Overview
 
-This project simulates a cross-border corporate client onboarding scenario and develops a rule-based KYC/AML risk scoring workflow.
+This portfolio project simulates a merchant onboarding risk decision workflow for a payment institution or fintech platform. It converts 500 reproducible synthetic merchant applications into explainable onboarding decisions, operational review queues, reason-code summaries, Excel workbooks, and English/Chinese reports.
 
-The objective is to demonstrate how structured client information, risk indicators and documentation checks can be used to classify corporate clients into different KYC/AML risk levels and identify cases requiring enhanced due diligence.
-
-The project is designed as a portfolio project for roles related to financial crime compliance, KYC/AML operations, cross-border financial services, risk analytics, client onboarding and fintech product risk control.
+The project is intentionally transparent and rule based. It does not claim to reproduce the internal system, policy, or data of Airwallex, Stripe, Adyen, Ant Group, Tencent, or any other company.
 
 ## 2. Business Context
 
-Cross-border financial services involve multiple risk dimensions, including:
+Merchant onboarding requires more than a single risk score. A practical workflow must combine business and legal-entity information, KYB/KYC evidence, UBO verification, MCC and business-model risk, website checks, screening red flags, expected payment exposure, hard-stop policy rules, specialist review routing, and management monitoring.
 
-- Jurisdiction risk
-- Sector risk
-- Ownership complexity
-- Transaction behaviour
-- Sanctions exposure
-- Politically exposed person indicators
-- Adverse news
-- KYC documentation quality
+This project demonstrates how those inputs can be structured into four clear outcomes:
 
-A structured KYC/AML risk scoring workflow can help compliance and risk teams identify high-risk clients, prioritise review resources and maintain a clear audit trail for onboarding decisions.
+- **Approve**
+- **Conditional Approve**
+- **Manual Review**
+- **Reject**
 
 ## 3. Dataset
 
-The project uses a synthetic dataset of 500 corporate clients.
+`data/synthetic_merchant_applications.csv` contains 500 synthetic applications generated with NumPy seed `42`. It includes:
 
-No real client information, personal data or confidential business data is used.
+- Merchant and application identifiers, entity type, countries, trading history, business category, MCC, and business model
+- Website status and declared-business match
+- Expected monthly TPV, average ticket, transaction count, cross-border/CNP exposure, refund and chargeback proxies, and fulfillment delay
+- Business licence, UBO, director identity, bank account, source-of-funds, and business-purpose checks
+- Synthetic sanctions, PEP, adverse-media, prior-processor, restricted/prohibited-business, and country-risk indicators
 
-The dataset includes:
+Names use the pattern `Merchant_0001 Ltd`; no real company names, website URLs, customers, merchants, transactions, or payments are used.
 
-- Client registration jurisdiction and operating region
-- Sector and requested financial product type
-- Ownership complexity and UBO identification status
-- Expected monthly transaction amount and frequency
-- Counterparty concentration and transaction anomaly score
-- PEP, sanctions and adverse news indicators
-- KYC documentation completeness, source of funds verification and business purpose clarity
+## 4. Merchant Onboarding Decision Workflow
 
-## 4. Risk Scoring Methodology
+1. Generate reproducible synthetic applications.
+2. Validate required fields and identifiers.
+3. Check KYB/KYC documentation and ownership.
+4. Assess MCC, business model, website, and payment exposure.
+5. Evaluate synthetic screening and policy red flags.
+6. Calculate the auxiliary `merchant_risk_score` and `risk_band`.
+7. Apply ordered reject, manual-review, conditional-approval, and standard-approval rules.
+8. Assign reason codes, recommended actions, review queues, and SLA priorities.
+9. Produce management workbooks and bilingual reports.
 
-The scoring framework uses six risk dimensions:
+`merchant_risk_score` supports prioritisation and reporting; it is not the sole decision factor. Hard-stop and mandatory-review policy rules take precedence.
 
-| Risk Dimension | Weight |
-|---|---:|
-| Jurisdiction Risk | 20% |
-| Sector Risk | 15% |
-| Ownership Complexity Risk | 15% |
-| Transaction Behaviour Risk | 20% |
-| Screening Risk | 20% |
-| Documentation Risk | 10% |
+## 5. Decision Outcomes
 
-Clients are classified into four categories:
+| Outcome | Meaning | Typical Routing |
+|---|---|---|
+| Approve | Complete low-risk application with no material red flags | Auto Approval |
+| Conditional Approve | Manageable document or payment-risk concern | KYB Review / Payment Risk Review |
+| Manual Review | Material KYB, screening, website, MCC, or payment-risk concern | KYB / Financial Crime / Payment Risk Review |
+| Reject | Hard stop or restricted activity with significant additional red flags | Senior Escalation |
 
-| Risk Level | Suggested Action |
-|---|---|
-| Low | Standard onboarding |
-| Medium | Compliance review |
-| High | Enhanced due diligence |
-| EDD Required | Escalation to compliance team |
+## 6. Key Results
 
-Override rules are applied for major red flags, including sanctions hits, PEP combined with adverse news, unidentified UBO, high-risk country exposure with incomplete documentation, and unverified source of funds combined with high anomaly scores.
+The deterministic 500-application run produces:
 
-## 5. Key Results
-
-In the synthetic portfolio of 500 clients:
-
-| Risk Level | Client Count | Percentage |
+| Decision Outcome | Applications | Rate |
 |---|---:|---:|
-| Low | 316 | 63.2% |
-| Medium | 77 | 15.4% |
-| High | 56 | 11.2% |
-| EDD Required | 51 | 10.2% |
+| Approve | 140 | 28.0% |
+| Conditional Approve | 151 | 30.2% |
+| Manual Review | 199 | 39.8% |
+| Reject | 10 | 2.0% |
 
-Additional findings:
+- Combined approval rate (Approve plus Conditional Approve): **58.2%**.
+- Average auxiliary merchant risk score: **18.5 / 100**.
+- High or urgent SLA cases: **209**.
 
-- 107 clients are classified as High Risk or EDD Required.
-- 233 clients have at least one documentation-related gap.
-- 125 clients have at least one screening-related indicator.
+These are synthetic demonstration results, not portfolio benchmarks or policy recommendations.
 
-## 6. Project Outputs
+## 7. Project Outputs
 
 | File | Description |
 |---|---|
-| `data/synthetic_clients.csv` | Synthetic corporate client dataset |
-| `outputs/risk_scored_clients.xlsx` | Full client risk scoring workbook |
-| `outputs/risk_dashboard.xlsx` | Excel dashboard for management-level KYC/AML risk monitoring |
-| `report/Project_Summary_EN.pdf` | English project summary |
-| `report/Project_Report_CN.pdf` | Chinese project report |
-| `docs/data_dictionary.md` | Dataset field definitions |
-| `docs/scoring_framework.md` | Risk scoring framework explanation |
-| `notebooks/01_generate_synthetic_data.py` | Python script for synthetic data generation |
-| `notebooks/02_create_risk_outputs.py` | Python script for risk output workbook |
-| `notebooks/03_create_dashboard.py` | Python script for Excel dashboard |
-| `notebooks/04_generate_report_html.py` | Python script for report HTML generation |
+| `data/synthetic_merchant_applications.csv` | Reproducible synthetic merchant applications |
+| `outputs/merchant_decision_output.xlsx` | Detailed decisions, review subsets, reason summary, policy rules, and methodology |
+| `outputs/merchant_onboarding_dashboard.xlsx` | Management dashboard and operational data sheets |
+| `docs/data_dictionary.md` | Field definitions and value conventions |
+| `docs/decision_framework.md` | Decision flow, outcomes, rules, score role, routing, and limitations |
+| `report/Project_Summary_EN.md` / `.html` | English project summary |
+| `report/Project_Report_CN.md` / `.html` | Chinese project report |
 
-## 7. Tools Used
+## 8. Tools Used
 
 - Python
-- pandas
-- NumPy
-- Excel
-- xlsxwriter
+- pandas and NumPy
+- openpyxl and XlsxWriter
+- matplotlib (available for optional analytical extensions)
 - Markdown
-- GitHub
+- Excel
+- Git
 
-## 8. Project Structure
+No complex machine-learning model is used.
+
+## 9. Project Structure
 
 ```text
 Cross-Border-KYC-Risk-Scoring/
-│
 ├── README.md
 ├── requirements.txt
-├── .gitignore
-│
 ├── data/
-│   └── synthetic_clients.csv
-│
+│   └── synthetic_merchant_applications.csv
 ├── docs/
 │   ├── data_dictionary.md
-│   └── scoring_framework.md
-│
+│   └── decision_framework.md
 ├── notebooks/
-│   ├── 01_generate_synthetic_data.py
-│   ├── 02_create_risk_outputs.py
-│   ├── 03_create_dashboard.py
+│   ├── 01_generate_merchant_applications.py
+│   ├── 02_run_decision_engine.py
+│   ├── 03_create_merchant_dashboard.py
 │   └── 04_generate_report_html.py
-│
 ├── outputs/
-│   ├── synthetic_clients_preview.xlsx
-│   ├── risk_scored_clients.xlsx
-│   └── risk_dashboard.xlsx
-│
+│   ├── merchant_decision_output.xlsx
+│   └── merchant_onboarding_dashboard.xlsx
 └── report/
     ├── Project_Summary_EN.md
     ├── Project_Summary_EN.html
-    ├── Project_Summary_EN.pdf
     ├── Project_Report_CN.md
-    ├── Project_Report_CN.html
-    └── Project_Report_CN.pdf
+    └── Project_Report_CN.html
 ```
 
-## 9. How to Reproduce
+Legacy V1 files may remain in the repository for history, but the files above are the V2 workflow and primary project outputs.
 
-Clone this repository and install dependencies:
+## 10. How to Reproduce
+
+Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
-Run the scripts in order:
+Run the workflow from the project root:
 
 ```bash
-python notebooks/01_generate_synthetic_data.py
-python notebooks/02_create_risk_outputs.py
-python notebooks/03_create_dashboard.py
-python notebooks/04_generate_report_html.py
+python3 notebooks/01_generate_merchant_applications.py
+python3 notebooks/02_run_decision_engine.py
+python3 notebooks/03_create_merchant_dashboard.py
+python3 notebooks/04_generate_report_html.py
 ```
 
-The generated files will be saved in the `data/`, `outputs/` and `report/` folders.
+If your environment exposes Python 3 as `python`, replace `python3` with `python`.
 
-## 10. Business Value
+## 11. Business Value
 
-This project demonstrates the ability to translate KYC/AML risk concepts into a structured analytical workflow.
+The project shows how policy concepts can be translated into structured data, ordered decision rules, explainable reason codes, specialist queues, SLA priorities, and management reporting. It is relevant to merchant onboarding, KYB/KYC operations, financial-crime risk, payment risk, risk analytics, and fintech product-risk roles.
 
-It combines:
+## 12. Limitations
 
-- Synthetic data generation
-- Client risk factor design
-- Rule-based risk scoring
-- Override rules for major red flags
-- High-risk and EDD case identification
-- Documentation gap analysis
-- Excel dashboard reporting
-- Methodology documentation
+- Synthetic data only; no real merchant, customer, transaction, or payment data.
+- Simplified rule-based workflow with manually designed thresholds and no real-portfolio calibration.
+- No real sanctions, PEP, adverse-media, company-registry, identity, bank-account, website-intelligence, or payment-data integration.
+- No production case management, audit logging, access control, regulatory mapping, quality assurance, or reviewer-feedback loop.
+- Not a production risk engine.
 
-The workflow is relevant to roles in financial crime compliance, KYC/AML operations, client onboarding, cross-border financial services, fintech product risk control and risk analytics.
+## 13. Disclaimer
 
-## 11. Limitations
-
-This project is a simplified portfolio demonstration and has several limitations:
-
-- The dataset is synthetic and does not represent any real client portfolio.
-- The scoring rules are manually designed and not calibrated using real institutional data.
-- The framework does not connect to real sanctions, PEP or adverse news databases.
-- The risk model is rule-based and does not include statistical model validation.
-- The project does not represent any financial institution's internal AML policy.
-
-## 12. Disclaimer
-
-This project is for portfolio demonstration only. It uses synthetic data and a simplified rule-based scoring framework. It does not represent a validated institutional AML model, regulatory advice or any specific financial institution's internal policy.
+This project is for portfolio demonstration only. It does not constitute legal, regulatory, compliance, credit, underwriting, or business advice, and it does not represent the internal policy or system of any financial institution, payment company, or fintech platform.
